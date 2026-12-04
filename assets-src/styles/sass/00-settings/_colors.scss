@@ -94,8 +94,9 @@ $warning-color:                 #c28605;
 $error-color:                   #a82615;
 
 /**
-Optional theme variables. When null, the properties that use them are omitted
-from the compiled CSS.
+Optional theme variables, set per theme below. Those that are null by default
+make Sass omit the properties that use them, and the banner variables default
+to the colors the components already used, so the default build is unchanged.
  */
 $heading-color:                 null;
 $global-nav-background:         null;
