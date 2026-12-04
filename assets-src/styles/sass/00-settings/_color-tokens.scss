@@ -26,7 +26,9 @@ $color-tokens: (
     "surface-subtle":   $mist-gray,
     "surface-muted":    #f5f5f5,
     "surface-alt":      #f3f3f6,
-    "banner-background": #f9dc4a,
+    "archive-banner-background": #f9dc4a,
+    "banner-background": $light-blue,
+    "banner-link":      $deep-blue,
 
     /* Neutral fills (disabled controls, decorative bars) */
     "neutral":              $twiki-gray,
@@ -72,6 +74,13 @@ $color-tokens: (
     "accent-pink":      $pink,
     "accent-violet":    #6200ee,
     "accent-violet-light": #baa1dd,
+
+    /* Elements without a color of their own in the default design.
+       currentcolor on the color property means inherit. */
+    "heading":                  currentcolor,
+    "banner-text":              currentcolor,
+    "global-nav-background":    transparent,
+    "global-nav-border":        none,
 
     /* Elevation */
     "shadow-soft":      rgba(55, 70, 95, 0.07),

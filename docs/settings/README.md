@@ -36,6 +36,10 @@ To change the colors, load a stylesheet after `core.css` and `advanced.css` that
 }
 ```
 
+Some tokens exist only so they can be overriden in a theme.
+
+`theme-incubation.css` (source in `assets-src/styles/sass/95-themes/`) is an example of such an override: it contains only token declarations.
+
 SVG files loaded with `<img>` or `url()` cannot read these properties and keep their own fills.
 
 ### Color contrast
