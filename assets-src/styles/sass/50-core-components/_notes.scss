@@ -17,17 +17,17 @@
 }
 
 .note--error {
-	border-color: $error-color;
+	border-color: color-token(error);
 }
 
 .note--info {
-	border-color: $info-color;
+	border-color: color-token(info);
 }
 
 .note--success {
-	border-color: $success-color;
+	border-color: color-token(success);
 }
 
 .note--warning {
-	border-color: $warning-color;
+	border-color: color-token(warning);
 }

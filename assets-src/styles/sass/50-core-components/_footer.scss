@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .global-footer {
-	border-block-start: solid 1px $border-color;
+	border-block-start: solid 1px color-token(border);
     padding-block: rem(20) rem(25);
 
 	a,
@@ -12,12 +12,12 @@
 	}
 
 	a {
-		color: $off-black;
+		color: color-token(text);
 
 		&:visited,
 		&:hover,
 		&:active {
-			color: $off-black;
+			color: color-token(text);
 		}
 	}
 }
@@ -57,8 +57,8 @@
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
+			background-color: color-token(focus);
+			background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
 		}
 	}
 }

@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .component--activity {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 	padding-block: rem(50);
 }
 
@@ -19,9 +19,9 @@
 }
 
 .component--activity .card {
-	background-color: $white;
+	background-color: color-token(surface);
 	border-radius: rem(4);
-	box-shadow: -1px 1px 4px 0 rgba(55,70,95,0.12);
+	box-shadow: -1px 1px 4px 0 color-token(shadow);
 	overflow: hidden;
 }
 

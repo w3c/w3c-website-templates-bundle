@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .component--slider {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 	padding-block: rem(50);
 
 	h2 {

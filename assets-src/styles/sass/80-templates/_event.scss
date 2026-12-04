@@ -24,19 +24,19 @@
 	}
 
 	&.conference::before {
-		background-color: $teal-green;
+		background-color: color-token(accent-teal);
 	}
 
 	&.meeting::before {
-		background-color: $aqua;
+		background-color: color-token(accent-aqua);
 	}
 
 	&.talk::before {
-		background-color: $deep-blue;
+		background-color: color-token(primary-strong);
 	}
 
 	&.workshop::before {
-		background-color: $red;
+		background-color: color-token(accent-red);
 	}
 
 	 h1 {

@@ -23,7 +23,7 @@
 }
 
 .breadcrumbs a {
-	color: $off-black;
+	color: color-token(text);
 	display: block;
 	font-size: var(--w3c-text-01);
 	padding-block: rem(11);
@@ -31,7 +31,7 @@
 	&:visited,
 	&:hover,
 	&:active {
-		color: $off-black;
+		color: color-token(text);
 	}
 }
 
@@ -41,7 +41,7 @@
 
 	&:hover,
 	&:focus {
-		outline-color: $off-black;
+		outline-color: color-token(text);
 	}
 }
 

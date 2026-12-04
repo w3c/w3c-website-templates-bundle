@@ -1,0 +1,89 @@
+/*------------------------------------*\
+    #Color tokens
+
+    Semantic colors consumed by components, as CSS custom properties
+    (--w3c-color-*). The values below are the defaults and are emitted once in
+    core.css (see _color-properties.scss). Components never reference the
+    palette from _colors.scss directly: they call color-token(name), which
+    outputs var(--w3c-color-name).
+
+    To change colors, load an extra stylesheet after core.css/advanced.css
+    that overrides the custom properties on :root.
+\*------------------------------------*/
+
+$color-tokens: (
+    /* Text */
+    "text":             $off-black,
+    "text-strong":      $black,
+    "text-muted":       $storm-gray,
+    "text-inverse":     $white,
+    "text-on-focus":    $black,
+    "text-soft":        #333,
+    "text-disabled":    #303030,
+
+    /* Surfaces */
+    "surface":          $white,
+    "surface-subtle":   $mist-gray,
+    "surface-muted":    #f5f5f5,
+    "surface-alt":      #f3f3f6,
+    "banner-background": #f9dc4a,
+
+    /* Neutral fills (disabled controls, decorative bars) */
+    "neutral":              $twiki-gray,
+    "neutral-strong":       $storm-gray,
+    "neutral-translucent":  rgba(#cecdcd, .5),
+
+    /* Borders */
+    "border":           $border-color,
+    "border-strong":    $black,
+    "border-input":     $input-border-color,
+    "border-translucent": rgba(0, 0, 0, .42),
+    "border-on-dark":   #649bc5,
+
+    /* Focus */
+    "focus":            $focus-color,
+    "focus-ink":        $black,
+
+    /* Links */
+    "link":             $link-color,
+    "link-visited":     $link-color--visited,
+    "link-hover":       $link-color--hover,
+    "link-strong":      #024488,
+
+    /* Brand */
+    "primary":          $w3c-blue,
+    "primary-strong":   $deep-blue,
+    "primary-subtle":   $light-blue,
+
+    /* Status */
+    "success":          $success-color,
+    "info":             $info-color,
+    "warning":          $warning-color,
+    "error":            $error-color,
+
+    /* Accents */
+    "accent-teal":      $teal-green,
+    "accent-aqua":      $aqua,
+    "accent-blue":      $blue,
+    "accent-red":       $red,
+    "accent-light-red": $light-red,
+    "accent-coral":     $coral,
+    "accent-purple":    $purple,
+    "accent-pink":      $pink,
+    "accent-violet":    #6200ee,
+    "accent-violet-light": #baa1dd,
+
+    /* Elevation */
+    "shadow-soft":      rgba(55, 70, 95, 0.07),
+    "shadow":           rgba(55, 70, 95, 0.12),
+    "shadow-strong":    rgba(84, 84, 84, 0.25),
+    "shadow-menu":      rgba(0, 0, 0, 0.256863),
+    "overlay-subtle":   rgba(0, 0, 0, 0.1)
+);
+
+@function color-token($name) {
+    @if not map-has-key($color-tokens, $name) {
+        @error "Unknown color token `#{$name}`.";
+    }
+    @return var(--w3c-color-#{$name});
+}

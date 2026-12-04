@@ -24,8 +24,8 @@
 	padding: rem(7) 0;
 
 	&:focus {
-		background-color: $focus-color;
-		border-color: $black;
+		background-color: color-token(focus);
+		border-color: color-token(border-strong);
 	}
 
 	&[aria-expanded='false'] .close-icon {
@@ -67,8 +67,8 @@
 }
 
 .global-nav__inner > ul {
-	border-block-end: solid 1px $border-color;
-	box-shadow: 0 8px 16px -5px rgba(55,70,95,0.07);
+	border-block-end: solid 1px color-token(border);
+	box-shadow: 0 8px 16px -5px color-token(shadow-soft);
 	display: flex;
 	flex-basis: 100%;
 	flex-wrap: wrap;
@@ -104,7 +104,7 @@
 	background-color: transparent;
 	border-color: transparent;
 	border-radius: 0;
-	color: $off-black;
+	color: color-token(text);
 	display: flex;
 	font-size: var(--w3c-text-0);
     inline-size: 100%;
@@ -128,9 +128,9 @@
     }
 
 	&:focus {
-		background-color: $focus-color;
+		background-color: color-token(focus);
 		background-image: none !important;
-		border-color: $black;
+		border-color: color-token(border-strong);
 	}
 
 	&[aria-expanded='false'] + * {
@@ -159,9 +159,9 @@
 }
 
 .global-nav__inner .nav__submenu {
-	background-color: $white;
-	border-block-end: solid 1px $border-color;
-	box-shadow: 0 8px 16px -5px rgba(55,70,95,0.07);
+	background-color: color-token(surface);
+	border-block-end: solid 1px color-token(border);
+	box-shadow: 0 8px 16px -5px color-token(shadow-soft);
 	display: block;
     inline-size: 100vw;
     inset-block-start: 0;
@@ -172,8 +172,8 @@
 	z-index: 5;
 
 	@include mq($bp-lap) {
-		border-block-end: solid 1px $border-color;
-		border-block-start: solid 1px $border-color;
+		border-block-end: solid 1px color-token(border);
+		border-block-start: solid 1px color-token(border);
 		inset-block-start: calc(100% + rem(26));
 		inset-inline-start: 50%;
 		min-block-size: auto;
@@ -195,7 +195,7 @@
 	}
 
 	> h2 {
-		color: $off-black;
+		color: color-token(text);
 		font-size: var(--w3c-text-4);
 		font-weight: $emphasis;
 		margin-block-start: rem(25);
@@ -220,7 +220,7 @@
 	}
 
 	> a {
-		color: $link-color;
+		color: color-token(link);
 		display: inline-block;
 		margin-block-end: 1rem;
 		margin-block-start: 0;
@@ -234,18 +234,18 @@
 		}
 
 		&:hover {
-			color: $link-color--hover;
+			color: color-token(link-hover);
 		}
 
 		&:focus {
-			color: $black;
+			color: color-token(text-strong);
 		}
 	}
 }
 
 .global-nav__inner [data-button='mobile-back'] {
 	align-items: center;
-    border-block-start: solid 1px $border-color;
+    border-block-start: solid 1px color-token(border);
 	border-radius: 0;
     display: flex;
 	font-size: var(--w3c-text-2);
@@ -258,7 +258,7 @@
     // Decorative chevron
     &::before {
         block-size: rem(16);
-        border-color: $black;
+        border-color: color-token(border-strong);
         border-style: solid;
         border-width: 0 rem(4) rem(4) 0;
         content: '';
@@ -285,7 +285,7 @@
 }
 
 .global-nav__inner .nav__submenu li {
-	border-block-end: solid 1px $border-color;
+	border-block-end: solid 1px color-token(border);
 	padding-block: rem(3);
 
 	@include mq($bp-lap) {
@@ -295,7 +295,7 @@
 }
 
 .global-nav__inner .nav__submenu li a {
-	color: $off-black;
+	color: color-token(text);
     display: block;
 	font-size: var(--w3c-text-1);
 	padding-block: rem(8);
@@ -310,7 +310,7 @@
         // Decorative chevron
         &::before {
             block-size: rem(16);
-            border-color: $w3c-blue;
+            border-color: color-token(primary);
             border-style: solid;
             border-width: 0 rem(4) rem(4) 0;
             content: '';
@@ -323,20 +323,20 @@
 	}
 
 	&:hover {
-		color: $link-color--hover;
+		color: color-token(link-hover);
 
         &::before {
-            border-color: $deep-blue;
+            border-color: color-token(primary-strong);
         }
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: color-token(focus);
+		background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+		color: color-token(text-on-focus);
 
         &::before {
-            border-color: $black;
+            border-color: color-token(border-strong);
         }
 	}
 }

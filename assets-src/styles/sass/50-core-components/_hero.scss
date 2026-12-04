@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .hero {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 
 	.l-sidebar > *,
 	.l-sidebar > * > * {
@@ -51,7 +51,7 @@
 }
 
 .hero--listing {
-	background-color: $white;
+	background-color: color-token(surface);
 	margin-block-end: rem(20);
 	padding-block-end: rem(40);
 
@@ -89,13 +89,13 @@
 		white-space: nowrap;
 
 		&:hover {
-			box-shadow: 0 0 4px 2px rgba(84,84,84,0.25);
+			box-shadow: 0 0 4px 2px color-token(shadow-strong);
 		}
 
 		&:focus {
 			border-color: inherit;
 			box-shadow: inset 0 0 0 2px;
-			outline: solid 3px $focus-color;
+			outline: solid 3px color-token(focus);
 			outline-offset: 0;
 		}
 	}

@@ -42,7 +42,7 @@
 
 .profile .profile-nav__inner {
 	@include mq($bp-tab-large) {
-		border-inline-start: solid 1px $border-color;
+		border-inline-start: solid 1px color-token(border);
 		padding-block: rem(10);
 		padding-inline: rem(20);
 	}
@@ -68,7 +68,7 @@
 	}
 
 	[aria-current] {
-		color: $off-black;
+		color: color-token(text);
 		text-decoration: none;
 	}
 }

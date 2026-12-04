@@ -21,9 +21,9 @@
 }
 
 .component--evangelists__list {
-	background-color: $deep-blue;
+	background-color: color-token(primary-strong);
 	border-radius: rem(6);
-	color: $white;
+	color: color-token(text-inverse);
 	overflow: hidden;
 	padding-block-start: rem(24);
 
@@ -42,7 +42,7 @@
     }
 
 	li + li {
-		border-block-start: solid 1px #649bc5;
+		border-block-start: solid 1px color-token(border-on-dark);
 	}
 
 	p {
@@ -62,18 +62,18 @@
 	}
 
 	a {
-		color: $white;
+		color: color-token(text-inverse);
 
 		&:visited,
 		&:hover,
 		&:active {
-			color: $white;
+			color: color-token(text-inverse);
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-			color: $black;
+			background-color: color-token(focus);
+			background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+			color: color-token(text-on-focus);
 		}
 	}
 }

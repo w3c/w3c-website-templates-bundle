@@ -3,9 +3,9 @@
 \*------------------------------------*/
 
 .avatar {
-    background-color: $white;
+    background-color: color-token(surface);
     block-size: rem(100);
-    border: solid 1px $w3c-blue;
+    border: solid 1px color-token(primary);
     border-radius: 50%;
     inline-size: rem(100);
     overflow: hidden;

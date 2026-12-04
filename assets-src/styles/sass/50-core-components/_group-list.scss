@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .component--group-list {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 	margin-block: 0;
 	padding-block: rem(50);
 }

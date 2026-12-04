@@ -15,7 +15,7 @@
 }
 
 .pagination + * {
-	border-block-start: solid 1px $border-color;
+	border-block-start: solid 1px color-token(border);
 	margin-block-start: rem(33);
 }
 
@@ -25,20 +25,20 @@
 	}
 
 	a {
-		color: $black;
+		color: color-token(text-strong);
 		display: block;
 		font-size: var(--w3c-text-01);
 		text-decoration: none;
 		padding: rem(11) rem(18);
 
 		&:visited {
-			color: $black;
+			color: color-token(text-strong);
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-			color: $black;
+			background-color: color-token(focus);
+			background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+			color: color-token(text-on-focus);
 			text-decoration: none;
 		}
 	}
@@ -48,17 +48,17 @@
 	}
 
 	a[href][aria-current] {
-		background-color: $link-color;
-		color: $white;
+		background-color: color-token(link);
+		color: color-token(text-inverse);
 		font-weight: bold;
 
 		&:hover {
-			color: $white;
+			color: color-token(text-inverse);
 			text-decoration: none;
 		}
 
 		&:focus {
-			color: $black;
+			color: color-token(text-strong);
 		}
 	}
 }

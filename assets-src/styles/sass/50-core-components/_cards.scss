@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .card:not(.card--user, .card--post, .card--event) {
-	background-color: $white;
+	background-color: color-token(surface);
     block-size: 100%;
 	border-radius: rem(4);
 	display: flex;
@@ -33,7 +33,7 @@
 
 .card__link {
 	border: 0;
-	color: $off-black;
+	color: color-token(text);
 	text-decoration: none;
 
 	&:hover {
@@ -41,9 +41,9 @@
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: color-token(focus);
+		background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+		color: color-token(text-on-focus);
 		text-decoration: none;
 	}
 }
@@ -52,7 +52,7 @@
 
 /* Card variants */
 :where(.card--event, .card--member, .card--group) {
-	box-shadow: -1px 1px 4px 0 rgba(55,70,95,0.12);
+	box-shadow: -1px 1px 4px 0 color-token(shadow);
 }
 
 
@@ -62,19 +62,19 @@
 	padding: 1rem;
 
 	&.conference {
-		border-color: $teal-green;
+		border-color: color-token(accent-teal);
 	}
 
 	&.meeting {
-		border-color: $aqua;
+		border-color: color-token(accent-aqua);
 	}
 
 	&.talk {
-		border-color: $deep-blue;
+		border-color: color-token(primary-strong);
 	}
 
 	&.workshop {
-		border-color: $red;
+		border-color: color-token(accent-red);
 	}
 
 	+ .card--event {
@@ -130,7 +130,7 @@
 	}
 
 	.date-location > div:last-child {
-		border-inline-start: solid 1px $border-color;
+		border-inline-start: solid 1px color-token(border);
 		padding-inline-start: rem(12);
 	}
 }
@@ -145,7 +145,7 @@
 	margin-block-end: rem(30);
 
 	+ .card--post {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px color-token(border);
 	}
 
 	.sidebar {
@@ -169,7 +169,7 @@
 		margin-block-start: rem(40);
 
 		a {
-			color: $black;
+			color: color-token(text-strong);
 
 			.icon {
 				block-size: 0.8em;
@@ -224,7 +224,7 @@
 	padding-block: rem(40) rem(30);
 
 	+ .card--user {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px color-token(border);
 	}
 
 	.sidebar {

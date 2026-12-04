@@ -10,11 +10,11 @@
 }
 
 .global-header {
-	background-color: $white;
+	background-color: color-token(surface);
 }
 
 .global-header .banner {
-	background-color: $light-blue;
+	background-color: color-token(primary-subtle);
 }
 
 .global-header .banner__inner {
@@ -27,16 +27,16 @@
 	}
 
 	a {
-		color: $deep-blue;
+		color: color-token(primary-strong);
 
 		&:focus {
-			color: $black;
+			color: color-token(text-strong);
 		}
 	}
 }
 
 #lang-nav {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 
 	.l-cluster > * {
 		justify-content: flex-end;
@@ -48,7 +48,7 @@
 	}
 
 	a {
-		color: $off-black;
+		color: color-token(text);
 		display: block;
 		font-size: var(--w3c-text-01);
 		padding-block: rem(12);

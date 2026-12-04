@@ -110,7 +110,7 @@ label,
 
 .field-hint {
 	font-size: var(--w3c-text-01);
-	color: $storm-gray;
+	color: color-token(text-muted);
 	margin-block: 0.25rem;
 	max-inline-size: rem($text-measure);
 }
@@ -121,7 +121,7 @@ label,
 }
 
 .required {
-	color: $storm-gray;
+	color: color-token(text-muted);
 	font-weight: normal;
 }
 
@@ -134,7 +134,7 @@ label,
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px $focus-color;
+		outline: solid 3px color-token(focus);
 		outline-offset: 0;
 	}
 }
@@ -150,7 +150,7 @@ label,
 		border-color: currentColor;
 		box-shadow: inset 0 0 0 4px;
 		margin-inline: rem(-5);
-		outline: 3px solid $focus-color;
+		outline: 3px solid color-token(focus);
 		padding-inline: rem(5);
 	}
 }
@@ -169,7 +169,7 @@ select {
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px $focus-color;
+		outline: solid 3px color-token(focus);
 		outline-offset: 0;
 	}
 }
@@ -319,7 +319,7 @@ Radio/checkbox inputs
 .radio-item:hover input:not(:disabled) + label,
 .checkbox-item:hover input:not(:disabled) + label {
 	&::before {
-		box-shadow: 0 0 0 4px $blue;
+		box-shadow: 0 0 0 4px color-token(accent-blue);
 	}
 }
 
@@ -328,7 +328,7 @@ Radio/checkbox inputs
 .checkbox-item input:focus + label {
 	&::before {
 		border-width: 4px;
-		box-shadow: 0 0 0 4px $focus-color;
+		box-shadow: 0 0 0 4px color-token(focus);
 	}
 }
 
@@ -336,7 +336,7 @@ Radio/checkbox inputs
 .radio-item:hover input:focus + label,
 .checkbox-item:hover input:focus + label {
 	&::before {
-		box-shadow: 0 0 0 4px $focus-color;
+		box-shadow: 0 0 0 4px color-token(focus);
 	}
 }
 
@@ -437,14 +437,14 @@ show all available options outright, rather than hide them behind a <select>
 
 	// Input with hover
 	> * > *:hover label {
-		background-color: $light-blue;
+		background-color: color-token(primary-subtle);
 	}
 
 	// Input with focus
 	input:focus + label {
-		border-color: $focus-color;
+		border-color: color-token(focus);
 		box-shadow: inset 0 0 0 4px;
-		outline: solid 2px $focus-color;
+		outline: solid 2px color-token(focus);
 	}
 
 	// Input checked
@@ -490,28 +490,28 @@ Fixed input widths
 Error styles
  */
 [data-component="error-summary"] li a {
-	color: $error-color;
+	color: color-token(error);
 	display: inline-block;
 	font-weight: bold;
 	padding-block: rem(10);
 
 	&:hover,
 	&:visited {
-		color: $error-color;
+		color: color-token(error);
 	}
 
 	&:focus {
-		color: $black;
+		color: color-token(text-strong);
 	}
 }
 
 .field--error {
-	border-inline-start: solid rem(5) $error-color;
+	border-inline-start: solid rem(5) color-token(error);
 	padding-inline-start: rem(15);
 
 	input:not([type="file"]),
 	textarea:not(:focus) {
-		border-color: $error-color;
+		border-color: color-token(error);
 	}
 
 	input:focus,
@@ -521,7 +521,7 @@ Error styles
 }
 
 .field-error-msg {
-	color: $error-color;
+	color: color-token(error);
 	font-weight: bold;
 	margin-block-start: rem(15);
 }
@@ -542,7 +542,7 @@ Progress bar
 	position: relative;
 
 	&::after {
-		background-color: $storm-gray;
+		background-color: color-token(neutral-strong);
 		block-size: rem(13);
 		content:'';
 		inline-size: rem(3);
@@ -571,7 +571,7 @@ Progress bar
 
 .progress-list li.complete {
 	&::after {
-		background-color: $teal-green;
+		background-color: color-token(accent-teal);
 	}
 }
 
@@ -603,28 +603,28 @@ Progress bar
 
 .progress-step__marker {
 	align-items: center;
-	background-color: $white;
+	background-color: color-token(surface);
 	block-size: rem(44);
-	border: solid 3px $storm-gray;
+	border: solid 3px color-token(border-input);
 	border-radius: 50%;
 	display: flex;
 	inline-size: rem(44);
 	justify-content: center;
 
 	@include mq($bp-tab-small) {
-		box-shadow: 0 0 0 rem(10) $white;
+		box-shadow: 0 0 0 rem(10) color-token(surface);
 	}
 }
 
 .progress-step__marker.complete {
-	background-color: $teal-green;
-	border-color: $teal-green;
-	color: $white;
+	background-color: color-token(accent-teal);
+	border-color: color-token(accent-teal);
+	color: color-token(text-inverse);
 	position: relative;
 
 	&::before,
 	&::after {
-		background-color: $teal-green;
+		background-color: color-token(accent-teal);
 		content: '';
 		position: absolute;
 	}
@@ -650,25 +650,25 @@ Progress bar
 }
 
 .progress-list a {
-	color: $storm-gray;
+	color: color-token(text-muted);
 
 	&:visited {
-		color: $link-color--visited;
+		color: color-token(link-visited);
 	}
 
 	&:hover {
-		color: $link-color--hover;
+		color: color-token(link-hover);
 	}
 
 	&:focus {
 		box-shadow: 0 0 0 2px;
-		color: $black;
-		outline: solid 3px $focus-color;
+		color: color-token(text-strong);
+		outline: solid 3px color-token(focus);
 		outline-offset: 2px;
 		text-decoration: none;
 	}
 
 	&:active {
-		color: $black;
+		color: color-token(text-strong);
 	}
 }

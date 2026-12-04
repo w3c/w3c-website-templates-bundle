@@ -7,7 +7,7 @@ blockquote {
 	position: relative;
 
 	&::before {
-		background-color: $twiki-gray;
+		background-color: color-token(neutral);
         block-size: 100%;
 		content: '';
         inline-size: rem(3);
@@ -25,7 +25,7 @@ blockquote {
     }
 
 	cite {
-		color: $off-black;
+		color: color-token(text);
 		font-size: var(--w3c-text-0);
 		font-style: normal;
 		font-weight: bold;

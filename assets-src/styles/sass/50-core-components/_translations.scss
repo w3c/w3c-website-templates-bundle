@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .translations {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 	font-size: var(--w3c-text-01);
 	padding: rem(10) rem(20);
 }
