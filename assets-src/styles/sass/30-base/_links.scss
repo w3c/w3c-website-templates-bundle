@@ -8,7 +8,7 @@ a:not([class]),
 a.with-icon--before,
 a.with-icon--after {
 	border: 0;
-	color: $link-color;
+	color: color-token(link);
 	cursor: pointer;
 	padding-inline: rem(2);
 
@@ -17,23 +17,23 @@ a.with-icon--after {
 	}
 
 	&:visited {
-		color: $link-color--visited;
+		color: color-token(link-visited);
 	}
 
 	&:hover {
-		color: $link-color--hover;
+		color: color-token(link-hover);
 		outline-width: 0; /* 1 */
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: color-token(focus);
+		background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+		color: color-token(text-on-focus);
 		text-decoration: none;
 	}
 
 	&:active {
-		color: $black;
+		color: color-token(text-strong);
 		outline-width: 0; /* 1 */
 	}
 }
@@ -41,22 +41,22 @@ a.with-icon--after {
 .heading-anchor {
     @extend a, :not([class]);
 
-    color: $storm-gray;
+    color: color-token(text-muted);
     font-weight: normal;
     opacity: 0.82;
     text-underline-offset: auto;
 
     &:visited {
-        color: $storm-gray;
+        color: color-token(text-muted);
     }
 
     &:hover {
-        color: $storm-gray;
+        color: color-token(text-muted);
         opacity: 1;
     }
 
     &:focus {
-        color: $black;
+        color: color-token(text-strong);
         opacity: 1;
     }
 }

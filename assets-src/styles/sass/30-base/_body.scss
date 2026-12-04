@@ -6,7 +6,7 @@
  Typographical styles for fonts are in 30-base/_typography.scss
  */
 body {
-	background-color: $white;
-	color: $off-black;
+	background-color: color-token(surface);
+	color: color-token(text);
 	overflow-x: hidden;
 }

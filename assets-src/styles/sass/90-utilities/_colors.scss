@@ -9,48 +9,48 @@
  */
 .u-bg-active.u-bg-active {
 
-	background-color: $coral;
-	border-color: $coral;
-	color: $off-black;
+	background-color: color-token(accent-coral);
+	border-color: color-token(accent-coral);
+	color: color-token(text);
 
 }
 
 .u-bg-category.u-bg-category {
 
-	background-color: $purple;
-	border-color: $purple;
-	color: $white;
+	background-color: color-token(accent-purple);
+	border-color: color-token(accent-purple);
+	color: color-token(text-inverse);
 
 }
 
 .u-bg-error.u-bg-error {
 
-	background-color: $error-color;
-	border-color: $error-color;
-	color: $white;
+	background-color: color-token(error);
+	border-color: color-token(error);
+	color: color-token(text-inverse);
 
 }
 
 .u-bg-info.u-bg-info {
 
-	background-color: $info-color;
-	border-color: $info-color;
-	color: $white;
+	background-color: color-token(info);
+	border-color: color-token(info);
+	color: color-token(text-inverse);
 
 }
 
 .u-bg-success.u-bg-success {
 
-	background-color: $success-color;
-	border-color: $success-color;
-	color: $white;
+	background-color: color-token(success);
+	border-color: color-token(success);
+	color: color-token(text-inverse);
 
 }
 
 .u-bg-warning.u-bg-warning {
-	background-color: $warning-color;
-	border-color: $warning-color;
-	color: $off-black;
+	background-color: color-token(warning);
+	border-color: color-token(warning);
+	color: color-token(text);
 }
 
 
@@ -60,40 +60,40 @@
  */
 .u-color-draft.u-color-draft {
 
-	background-color: $white;
-	border-color: $off-black;
-	color: $off-black;
+	background-color: color-token(surface);
+	border-color: color-token(text);
+	color: color-token(text);
 
 }
 
 .u-color-error.u-color-error {
 
-	background-color: $white;
-	border-color: $error-color;
-	color: $error-color;
+	background-color: color-token(surface);
+	border-color: color-token(error);
+	color: color-token(error);
 
 }
 
 .u-color-info.u-color-info {
 
-	background-color: $white;
-	border-color: $info-color;
-	color: $info-color;
+	background-color: color-token(surface);
+	border-color: color-token(info);
+	color: color-token(info);
 
 }
 
 .u-color-success.u-color-success {
 
-	background-color: $white;
-	border-color: $success-color;
-	color: $success-color;
+	background-color: color-token(surface);
+	border-color: color-token(success);
+	color: color-token(success);
 
 }
 
 .u-color-warning.u-color-warning {
 
-	background-color: $white;
-	border-color: $warning-color;
-	color: $off-black;
+	background-color: color-token(surface);
+	border-color: color-token(warning);
+	color: color-token(text);
 
 }

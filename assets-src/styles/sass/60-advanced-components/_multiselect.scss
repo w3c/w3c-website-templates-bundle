@@ -8,7 +8,7 @@
 }
 
 .combo-menu {
-	background-color: #f5f5f5;
+	background-color: color-token(surface-muted);
 	display: none;
     inline-size: 100%;
     inset-block-start: 100%;
@@ -20,7 +20,7 @@
 }
 
 .combo-menu:not(:empty) {
-	border: 1px solid rgba(0, 0, 0, .42);
+	border: 1px solid color-token(border-translucent);
 	border-radius: 0 0 4px 4px;
 }
 
@@ -34,7 +34,7 @@
 
 .combo-option.option-current,
 .combo-option:hover {
-	background-color: rgba(0, 0, 0, 0.1);
+	background-color: color-token(overlay-subtle);
 }
 
 .combo-option.option-selected {
@@ -44,8 +44,8 @@
 
 .combo-option.option-selected::after {
     block-size: rem(16);
-	border-block-end: 2px solid $black;
-	border-inline-end: 2px solid $black;
+	border-block-end: 2px solid color-token(border-strong);
+	border-inline-end: 2px solid color-token(border-strong);
 	content: '';
     inline-size: rem(8);
     inset-block-start: 50%;
@@ -69,10 +69,10 @@
 }
 
 .remove-option {
-	background-color: #024488;
-	border: 1px solid #024488;
+	background-color: color-token(link-strong);
+	border: 1px solid color-token(link-strong);
 	border-radius: 3px;
-	color: #fff;
+	color: color-token(text-inverse);
 	font-size: 0.75em;
 	font-weight: bold;
 	margin-block-end: rem(6);
@@ -82,14 +82,14 @@
 }
 
 .remove-option:focus {
-	border-color: #baa1dd;
-	box-shadow: 0 0 3px 1px #6200ee;
+	border-color: color-token(accent-violet-light);
+	box-shadow: 0 0 3px 1px color-token(accent-violet);
 	outline: 3px solid transparent;
 }
 
 .remove-option::before,
 .remove-option::after {
-	border-inline-end: 2px solid #fff;
+	border-inline-end: 2px solid color-token(text-inverse);
 	content: "";
 	block-size: 1em;
     inline-size: 0;

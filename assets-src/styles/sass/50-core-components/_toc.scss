@@ -17,7 +17,7 @@
 
 // Only apply the border to the top level list
 .toc > ul {
-	border-inline-start: solid 3px $w3c-blue;
+	border-inline-start: solid 3px color-token(primary);
 }
 
 .toc ul {

@@ -4,9 +4,9 @@
 
 .component--collapsibles {
 	> div {
-		background-color: $white;
+		background-color: color-token(surface);
 		border-radius: rem(6);
-		box-shadow: rem(-1) rem(1) rem(4) rgba(55, 70, 95, 0.12);
+		box-shadow: rem(-1) rem(1) rem(4) color-token(shadow);
 		padding: rem(25);
 	}
 

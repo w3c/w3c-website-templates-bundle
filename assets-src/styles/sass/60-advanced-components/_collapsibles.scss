@@ -21,7 +21,7 @@
 			font-size: var(--w3c-text-01);
 			font-weight: normal;
             inline-size: 100%;
-			color: #333;
+			color: color-token(text-soft);
 			order: 2;
 		}
 
@@ -44,7 +44,7 @@
 
 		&:focus {
 			border-color: inherit;
-			background-color: $focus-color;
+			background-color: color-token(focus);
 			text-decoration: none;
 		}
 	}

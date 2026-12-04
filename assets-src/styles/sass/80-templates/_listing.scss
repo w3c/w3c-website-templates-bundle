@@ -11,13 +11,13 @@
 
 .listing:not(.technical-reports) {
 	#breadcrumb {
-		background-color: $white;
+		background-color: color-token(surface);
 	}
 
 	main,
 	#main {
-		background-color: $mist-gray;
-		box-shadow: 0 0 0 100vmax $mist-gray;
+		background-color: color-token(surface-subtle);
+		box-shadow: 0 0 0 100vmax color-token(surface-subtle);
 		clip-path: inset(0 -100vmax);
 	}
 

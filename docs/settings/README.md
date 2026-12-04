@@ -12,6 +12,32 @@ The `$text-measure` variable is used to limit the maximum line length of text co
 
 A limited range of prototyping colors, a custom color palette specific to your project, and common social media brand colors.
 
+### Color tokens
+
+Components do not use the palette above directly. They use semantic tokens, which are CSS custom properties named `--w3c-color-*` and declared on `:root` in `core.css` (`advanced.css` relies on `core.css` being loaded). The token map, with its default values, is in `assets-src/styles/sass/00-settings/_color-tokens.scss`.
+
+In Sass, read a token with `color-token(name)`, which outputs `var(--w3c-color-name)`:
+
+```scss
+.card {
+    background-color: color-token(surface);
+    border: solid 1px color-token(border);
+}
+```
+
+Name tokens after their role, not their color, so that an override can change the value (`primary`, not `blue`). If the same palette color plays different roles, give each role its own token (`surface` and `text-inverse` are both white by default but must not necessarily change together).
+
+To change the colors, load a stylesheet after `core.css` and `advanced.css` that overrides the tokens:
+
+```css
+:root {
+    --w3c-color-primary: #9d3718;
+    --w3c-color-link: #9d3718;
+}
+```
+
+SVG files loaded with `<img>` or `url()` cannot read these properties and keep their own fills.
+
 ### Color contrast
 
 Make sure that the contrast ratio of text and interactive elements on your site meets the requirements of **<dfn id="wcag"><abbr title="Web Content Accessibility Guidelines">WCAG</abbr></dfn> 2.2** as paraphrased in the following sections. An ideal contrast range to meet all requirements is 7:1 - 15:1. Higher contrast ratios can be triggering for some people.

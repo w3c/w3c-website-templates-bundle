@@ -3,8 +3,8 @@
 \*------------------------------------*/
 
 .banner.banner--access-control.acl-private, .banner.banner--access-control.acl-user {
-  background-color: $teal-green;
-  color: $white;
+  background-color: color-token(accent-teal);
+  color: color-token(text-inverse);
 
 	.icon {
 		filter: invert(1);
@@ -12,11 +12,11 @@
 }
 
 .banner--access-control.acl-member {
-	background-color: $pink;
-	color: $black;
+	background-color: color-token(accent-pink);
+	color: color-token(text-strong);
 }
 
 .banner--access-control.acl-team {
-	background-color: $light-red;
-	color: $black;
+	background-color: color-token(accent-light-red);
+	color: color-token(text-strong);
 }

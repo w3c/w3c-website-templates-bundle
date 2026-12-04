@@ -4,16 +4,16 @@
 
 .technical-reports {
 	.wrap {
-		background-color: $white;
+		background-color: color-token(surface);
 	}
 
 	.hero {
-		background-color: $white;
+		background-color: color-token(surface);
 		margin-block-end: rem(20);
 		padding-block-end: 0;
 
 		.l-box {
-			background-color: #f3f3f6;
+			background-color: color-token(surface-alt);
 			border-radius: rem(4);
 		}
 
@@ -22,13 +22,13 @@
 		}
 
 		.field-hint {
-			color: $off-black;
+			color: color-token(text);
 		}
 	}
 
 	.checkbox-item label::before,
 	.radio-item label::before {
-		background-color: $white;
+		background-color: color-token(surface);
 	}
 
     // Close visual gap between end of visible text and CSS-inserted colon caused by visuallyhidden <span>
@@ -39,7 +39,7 @@
 }
 
 .tr-list__item {
-	border-block-end: 1px solid $twiki-gray;
+	border-block-end: 1px solid color-token(border);
 	font-size: var(--w3c-text-01);
 	padding-block-end: rem(8);
 	padding-block-start: rem(20);

@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .comments {
-	background-color: $mist-gray;
+	background-color: color-token(surface-subtle);
 	padding-block: rem(50);
 
 	h2 {
@@ -21,7 +21,7 @@
 	}
 
 	> li {
-		border-block-end: solid 1px $border-color;
+		border-block-end: solid 1px color-token(border);
 		padding-block-end: rem(50);
 	}
 
@@ -58,7 +58,7 @@
 	position: relative;
 
 	&::before {
-		background-color: $w3c-blue;
+		background-color: color-token(primary);
         block-size: 100%;
 		border-radius: rem(3);
 		content: '';
@@ -69,7 +69,7 @@
 	}
 
 	> li {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px color-token(border);
 	}
 }
 

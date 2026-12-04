@@ -111,7 +111,7 @@ figure {
 hr {
     block-size: 0;
     border: 0;
-    border-block-start: 1px solid $twiki-gray;
+    border-block-start: 1px solid color-token(border);
     overflow: visible;
 }
 

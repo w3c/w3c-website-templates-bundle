@@ -23,7 +23,7 @@
 }
 
 .global-nav__inner > ul {
-	background-color: $white;
+	background-color: color-token(surface);
 	display: flex;
 	flex-basis: 100%;
 	flex-wrap: wrap;
@@ -51,7 +51,7 @@ li.top-nav-item + li.top-nav-item {
 }
 
 .global-nav__inner .top-nav-item {
-	border-block-end: solid 1px $border-color;
+	border-block-end: solid 1px color-token(border);
 	flex-basis: 100%;
 
 	@include mq($bp-lap) {
@@ -61,7 +61,7 @@ li.top-nav-item + li.top-nav-item {
 }
 
 .nav-link {
-	color: $off-black;
+	color: color-token(text);
 	display: block;
 	padding: rem(10) 0;
 	position: relative;
@@ -95,8 +95,8 @@ li.top-nav-item + li.top-nav-item {
 
 .logo-link {
 	&:focus {
-		box-shadow: 0 0 0 3px $black;
-		outline: solid 3px $focus-color;
+		box-shadow: 0 0 0 3px color-token(border-strong);
+		outline: solid 3px color-token(focus);
 		outline-offset: 3px;
 	}
 
@@ -104,7 +104,7 @@ li.top-nav-item + li.top-nav-item {
 		position: relative;
 
 		&::before {
-			background-color: $w3c-blue;
+			background-color: color-token(primary);
             block-size: rem(3);
 			content:'';
 			display: none;
@@ -122,7 +122,7 @@ li.top-nav-item + li.top-nav-item {
 
 .icon-link {
 	align-items: center;
-	color: $off-black;
+	color: color-token(text);
 	display: flex;
 	min-block-size: rem(44);
 	text-decoration: none !important;
@@ -140,13 +140,13 @@ li.top-nav-item + li.top-nav-item {
 
 	&:visited,
 	&:hover {
-		color: $off-black !important;
+		color: color-token(text) !important;
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: color-token(focus);
+		background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+		color: color-token(text-on-focus);
 	}
 
 	.hide-at-max-width {
@@ -185,7 +185,7 @@ li.top-nav-item + li.top-nav-item {
 		white-space: nowrap;
 
 		&::before {
-			background-color: $w3c-blue;
+			background-color: color-token(primary);
             block-size: rem(3);
 			content:'';
 			display: none;
@@ -200,9 +200,9 @@ li.top-nav-item + li.top-nav-item {
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-			color: $black;
+			background-color: color-token(focus);
+			background-image: linear-gradient(to top, color-token(focus-ink) 3px, color-token(focus) 3px, color-token(focus));
+			color: color-token(text-on-focus);
 		}
 
 		&:focus:hover::before {
@@ -217,9 +217,9 @@ li.top-nav-item + li.top-nav-item {
 
 #archive-nav ul,
 #category-nav ul {
-	background-color: $white;
+	background-color: color-token(surface);
     block-size: rem(180);
-	border: solid 1px $border-color;
+	border: solid 1px color-token(border);
 	overflow: auto;
 
 	a {

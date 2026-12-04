@@ -10,10 +10,10 @@
 button,
 .button {
     align-items: center;
-	background-color: $link-color;
-	border: solid 2px $link-color;
+	background-color: color-token(link);
+	border: solid 2px color-token(link);
 	border-radius: rem(24);
-	color: $white;
+	color: color-token(text-inverse);
 	display: inline-flex;
 	font-size: var(--w3c-text-01);
 	font-weight: $emphasis;
@@ -23,15 +23,15 @@ button,
 	padding: rem(11) rem(24);
 
 	&:hover {
-		background-color: $link-color--hover;
-		border-color: $link-color--hover;
+		background-color: color-token(link-hover);
+		border-color: color-token(link-hover);
 	}
 
 	&:focus,
 	&:active {
-		color: $black;
-		background-color: $focus-color;
-		border-color: $black;
+		color: color-token(text-strong);
+		background-color: color-token(focus);
+		border-color: color-token(border-strong);
 	}
 }
 
@@ -57,18 +57,18 @@ Remove link styling from links styled as buttons.
 // For buttons with a visible border
 .button--alt {
 	background-color: transparent;
-	color: $link-color;
+	color: color-token(link);
 
 	&:hover {
-		background-color: $light-blue;
-		color: $link-color--hover;
+		background-color: color-token(primary-subtle);
+		color: color-token(link-hover);
 	}
 
 	&:focus,
 	&:active {
-		background-color: $focus-color;
+		background-color: color-token(focus);
 		border-width: 3px;
-		color: $black;
+		color: color-token(text-on-focus);
 		padding: rem(10) rem(23);
 	}
 }
@@ -79,7 +79,7 @@ Remove link styling from links styled as buttons.
 	background-color: transparent;
 	border-color: transparent;
 	border-radius: 0;
-	color: $black;
+	color: color-token(text-strong);
 	font-weight: normal;
 	padding-inline: 0;
 
@@ -94,17 +94,17 @@ Remove link styling from links styled as buttons.
 .button[disabled],
 .button[disabled],
 .button.js-disabled {
-	background-color: $twiki-gray;
-	border-color: $twiki-gray;
+	background-color: color-token(neutral);
+	border-color: color-token(border);
 	box-shadow: none;
-	color: #303030;
+	color: color-token(text-disabled);
 	cursor: not-allowed;
 
 	&:hover,
 	&:focus,
 	&:active {
-		background-color: $twiki-gray;
-		color: #303030;
+		background-color: color-token(neutral);
+		color: color-token(text-disabled);
 		outline: 0;
 	}
 }

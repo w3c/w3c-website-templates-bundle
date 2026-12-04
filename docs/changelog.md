@@ -1,5 +1,15 @@
 # Changelog
 
+## December 2026
+
+### Colors are now CSS custom properties
+
+Components no longer use the Sass color variables directly. They use semantic tokens, exposed as CSS custom properties named `--w3c-color-*` (for example `--w3c-color-text`, `--w3c-color-surface`, `--w3c-color-focus`, `--w3c-color-primary`). In Sass, use `color-token(name)`, which outputs `var(--w3c-color-name)`.
+
+The default values are the previous colors and are declared on `:root` in `core.css`, so `core.css` and `advanced.css` look exactly as before. Override them with an additional stylesheet loaded after `core.css` and `advanced.css`. See [Settings](settings/README.md#color-tokens).
+
+The Sass palette variables (`$w3c-blue`, `$twiki-gray`, ...) still exist but only feed the token defaults.
+
 ## November 2026
 
 ### New incubation theme colors

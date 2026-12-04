@@ -1,0 +1,12 @@
+/*------------------------------------*\
+    #Color custom properties
+
+    Emits the default value of every color token. Imported by core.css only:
+    advanced.css relies on core.css being loaded.
+\*------------------------------------*/
+
+:root {
+    @each $name, $value in $color-tokens {
+        --w3c-color-#{$name}: #{$value};
+    }
+}

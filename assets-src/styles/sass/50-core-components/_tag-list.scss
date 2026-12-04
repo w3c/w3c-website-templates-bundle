@@ -11,9 +11,9 @@
 }
 
 .tag {
-	background-color: rgba(#cecdcd, 0.5);
+	background-color: color-token(neutral-translucent);
 	background-clip: padding-box;
-	border: solid 2px rgba(#cecdcd, 0.5);
+	border: solid 2px color-token(neutral-translucent);
 	border-radius: rem(4);
 	display: inline-block;
 	font-size: var(--w3c-text-01);
