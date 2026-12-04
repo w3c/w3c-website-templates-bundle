@@ -14,7 +14,8 @@
 }
 
 .global-header .banner {
-	background-color: color-token(primary-subtle);
+	background-color: color-token(banner-background);
+	color: color-token(banner-text);
 }
 
 .global-header .banner__inner {
@@ -27,7 +28,7 @@
 	}
 
 	a {
-		color: color-token(primary-strong);
+		color: color-token(banner-link);
 
 		&:focus {
 			color: color-token(text-strong);

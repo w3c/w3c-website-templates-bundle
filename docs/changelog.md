@@ -2,6 +2,10 @@
 
 ## December 2026
 
+### Incubation theme stylesheet
+
+`theme-incubation.css` (source: `assets-src/styles/sass/95-themes/_incubation.scss`) gives the incubation subsite its identity. Load it after `core.css` and `advanced.css`: it only overrides color tokens. It overrides the existing tokens (`primary`, `primary-strong`, `primary-subtle`, `link`, `link-hover`, `info`, `banner-background`, `banner-link`) and four tokens for elements that have no color of their own in the default design: `heading` (main `h1`/`h2`), `banner-text`, `global-nav-background` and `global-nav-border`.
+
 ### Colors are now CSS custom properties
 
 Components no longer use the Sass color variables directly. They use semantic tokens, exposed as CSS custom properties named `--w3c-color-*` (for example `--w3c-color-text`, `--w3c-color-surface`, `--w3c-color-focus`, `--w3c-color-primary`). In Sass, use `color-token(name)`, which outputs `var(--w3c-color-name)`.

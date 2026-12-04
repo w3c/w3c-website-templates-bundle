@@ -1,0 +1,21 @@
+/*------------------------------------*\
+    #Incubation theme
+
+    Color scheme of the incubation subsite: overrides color tokens only. Load
+    this stylesheet after core.css and advanced.css.
+\*------------------------------------*/
+
+:root {
+    --w3c-color-primary: #{$terracotta};
+    --w3c-color-primary-strong: #{$midnight};
+    --w3c-color-primary-subtle: #{$sand};
+    --w3c-color-link: #{$terracotta};
+    --w3c-color-link-hover: #{$midnight};
+    --w3c-color-info: #{$midnight};
+    --w3c-color-banner-background: #{$terracotta};
+    --w3c-color-banner-link: #{$white};
+    --w3c-color-banner-text: #{$white};
+    --w3c-color-heading: #{$terracotta};
+    --w3c-color-global-nav-background: #{$sand};
+    --w3c-color-global-nav-border: 4px solid #{$rust};
+}
