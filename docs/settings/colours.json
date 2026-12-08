@@ -1,11 +1,41 @@
 [
 	{
-		"title": "Text",
+		"title": "Body and text",
 		"colors": [
 			{
 				"color": "#111111",
-				"variable": "$off-black",
-				"notes": "Default text color"
+				"variable": "--w3c-body-color",
+				"alt-variable": "--w3c-off-black"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-body-bg",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-emphasis-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#545454",
+				"variable": "--w3c-secondary-color",
+				"alt-variable": "--w3c-storm-gray"
+			},
+			{
+				"color": "#f8f8fb",
+				"variable": "--w3c-secondary-bg",
+				"alt-variable": "--w3c-mist-gray"
+			},
+			{
+				"color": "#cac9c9",
+				"variable": "--w3c-border-color",
+				"alt-variable": "--w3c-twiki-gray"
+			},
+			{
+				"color": "#cac9c9",
+				"variable": "--w3c-placeholder-color",
+				"alt-variable": "--w3c-twiki-gray"
 			}
 		]
 	},
@@ -14,188 +44,628 @@
 		"colors": [
 			{
 				"color": "#005a9c",
-				"variable": "$link-color",
-				"alt-variable": "$w3c-blue",
-				"notes": "Link default color"
-			},
-			{
-				"color": "#002a56",
-				"variable": "$link-color--hover",
-				"alt-variable": "$deep-blue",
-				"notes": "Link hover color"
+				"variable": "--w3c-link-color",
+				"alt-variable": "--w3c-blue"
 			},
 			{
 				"color": "#75336c",
-				"variable": "$link-color--visited",
-				"alt-variable": "$purple",
-				"notes": "Link visited color"
+				"variable": "--w3c-link-visited-color",
+				"alt-variable": "--w3c-purple"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-link-hover-color",
+				"alt-variable": "--w3c-deep-blue"
 			}
 		]
 	},
 	{
-		"title": "Borders",
+		"title": "Focus",
 		"colors": [
 			{
-				"color": "#bdbdbd",
-				"variable": "$border-color",
+				"color": "#f9dc4a",
+				"variable": "--w3c-focus-bg",
+				"alt-variable": "--w3c-yellow"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-focus-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-focus-border-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#f9dc4a",
+				"variable": "--w3c-focus-ring-color",
+				"alt-variable": "--w3c-yellow"
+			}
+		]
+	},
+	{
+		"title": "Fills: primary, subtle and inverse",
+		"colors": [
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-primary-color",
+				"alt-variable": "--w3c-blue"
+			},
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-primary-bg",
+				"alt-variable": "--w3c-blue"
+			},
+			{
+				"color": "#cbe0fb",
+				"variable": "--w3c-primary-subtle-bg",
+				"alt-variable": "--w3c-light-blue"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-inverse-bg",
+				"alt-variable": "--w3c-deep-blue"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-inverse-color",
+				"alt-variable": "--w3c-white"
+			}
+		]
+	},
+	{
+		"title": "Status",
+		"colors": [
+			{
+				"color": "#046704",
+				"variable": "--w3c-success-color",
+				"alt-variable": "--w3c-dark-green"
+			},
+			{
+				"color": "#046704",
+				"variable": "--w3c-success-bg",
+				"alt-variable": "--w3c-dark-green"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-success-contrast-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-info-color",
+				"alt-variable": "--w3c-deep-blue"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-info-bg",
+				"alt-variable": "--w3c-deep-blue"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-info-contrast-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#c28605",
+				"variable": "--w3c-warning-color",
+				"alt-variable": "--w3c-amber"
+			},
+			{
+				"color": "#c28605",
+				"variable": "--w3c-warning-bg",
+				"alt-variable": "--w3c-amber"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-warning-contrast-color",
+				"alt-variable": "--w3c-off-black"
+			},
+			{
+				"color": "#a82615",
+				"variable": "--w3c-error-color",
+				"alt-variable": "--w3c-dark-red"
+			},
+			{
+				"color": "#a82615",
+				"variable": "--w3c-error-bg",
+				"alt-variable": "--w3c-dark-red"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-error-contrast-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#fc7750",
+				"variable": "--w3c-active-bg",
+				"alt-variable": "--w3c-coral"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-active-color",
+				"alt-variable": "--w3c-off-black"
+			},
+			{
+				"color": "#75336c",
+				"variable": "--w3c-category-bg",
+				"alt-variable": "--w3c-purple"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-category-color",
+				"alt-variable": "--w3c-white"
+			}
+		]
+	},
+	{
+		"title": "Shadows",
+		"colors": [
+			{
+				"color": "rgba(55, 70, 95, 0.07)",
+				"variable": "--w3c-shadow-color-sm"
+			},
+			{
+				"color": "rgba(55, 70, 95, 0.12)",
+				"variable": "--w3c-shadow-color"
+			},
+			{
+				"color": "rgba(84, 84, 84, 0.25)",
+				"variable": "--w3c-shadow-color-lg"
+			}
+		]
+	},
+	{
+		"title": "Buttons",
+		"colors": [
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-button-bg",
+				"alt-variable": "--w3c-link-color"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-button-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-button-border-color",
+				"alt-variable": "--w3c-link-color"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-button-hover-bg",
+				"alt-variable": "--w3c-link-hover-color"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-button-hover-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-button-hover-border-color",
+				"alt-variable": "--w3c-link-hover-color"
+			},
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-button-alt-color",
+				"alt-variable": "--w3c-link-color"
+			},
+			{
+				"color": "#cbe0fb",
+				"variable": "--w3c-button-alt-hover-bg",
+				"alt-variable": "--w3c-primary-subtle-bg"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-button-alt-hover-color",
+				"alt-variable": "--w3c-link-hover-color"
+			},
+			{
+				"color": "#cac9c9",
+				"variable": "--w3c-button-disabled-bg",
+				"alt-variable": "--w3c-twiki-gray"
+			},
+			{
+				"color": "#303030",
+				"variable": "--w3c-button-disabled-color",
+				"alt-variable": "--w3c-dark-gray"
+			}
+		]
+	},
+	{
+		"title": "Header and banners",
+		"colors": [
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-header-bg",
+				"alt-variable": "--w3c-body-bg"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-header-color",
+				"alt-variable": "--w3c-body-color"
+			},
+			{
+				"color": "#cbe0fb",
+				"variable": "--w3c-banner-bg",
+				"alt-variable": "--w3c-light-blue"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-banner-color",
+				"alt-variable": "--w3c-body-color"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-banner-link-color",
+				"alt-variable": "--w3c-deep-blue"
+			},
+			{
+				"color": "#f9dc4a",
+				"variable": "--w3c-archive-banner-bg",
+				"alt-variable": "--w3c-yellow"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-archive-banner-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#024488",
+				"variable": "--w3c-archive-banner-link-color",
+				"alt-variable": "--w3c-royal-blue"
+			},
+			{
+				"color": "#e93737",
+				"variable": "--w3c-badge-bg",
+				"alt-variable": "--w3c-red"
+			},
+			{
+				"color": "#237978",
+				"variable": "--w3c-acl-private-bg",
+				"alt-variable": "--w3c-teal-green"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-acl-private-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#ddb0c8",
+				"variable": "--w3c-acl-member-bg",
+				"alt-variable": "--w3c-pink"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-acl-member-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#ec7070",
+				"variable": "--w3c-acl-team-bg",
+				"alt-variable": "--w3c-light-red"
+			},
+			{
+				"color": "#000000",
+				"variable": "--w3c-acl-team-color",
+				"alt-variable": "--w3c-black"
+			}
+		]
+	},
+	{
+		"title": "Content",
+		"colors": [
+			{
+				"color": "#75336c",
+				"variable": "--w3c-quote-color",
+				"alt-variable": "--w3c-purple"
+			},
+			{
+				"color": "rgba(206, 205, 205, 0.5)",
+				"variable": "--w3c-table-stripe-bg"
+			},
+			{
+				"color": "rgba(206, 205, 205, 0.5)",
+				"variable": "--w3c-tag-bg"
+			},
+			{
+				"color": "rgba(206, 205, 205, 0.5)",
+				"variable": "--w3c-tag-border-color"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-tag-color",
+				"alt-variable": "--w3c-body-color"
+			},
+			{
+				"color": "rgba(206, 205, 205, 0.5)",
+				"variable": "--w3c-maturity-level-bg"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-maturity-level-color",
+				"alt-variable": "--w3c-body-color"
+			},
+			{
+				"color": "#649bc5",
+				"variable": "--w3c-evangelists-border-color",
+				"alt-variable": "--w3c-sky-blue"
+			},
+			{
+				"color": "#333333",
+				"variable": "--w3c-collapsibles-color",
+				"alt-variable": "--w3c-charcoal"
+			},
+			{
+				"color": "#f3f3f6",
+				"variable": "--w3c-technical-reports-hero-bg",
+				"alt-variable": "--w3c-cloud-gray"
+			},
+			{
+				"color": "#237978",
+				"variable": "--w3c-event-conference-color",
+				"alt-variable": "--w3c-teal-green"
+			},
+			{
+				"color": "#1bc0d7",
+				"variable": "--w3c-event-meeting-color",
+				"alt-variable": "--w3c-aqua"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-event-talk-color",
+				"alt-variable": "--w3c-deep-blue"
+			},
+			{
+				"color": "#e93737",
+				"variable": "--w3c-event-workshop-color",
+				"alt-variable": "--w3c-red"
+			}
+		]
+	},
+	{
+		"title": "Forms and widgets",
+		"colors": [
+			{
+				"color": "#545454",
+				"variable": "--w3c-progress-color",
+				"alt-variable": "--w3c-storm-gray"
+			},
+			{
+				"color": "#237978",
+				"variable": "--w3c-progress-complete-color",
+				"alt-variable": "--w3c-teal-green"
+			},
+			{
+				"color": "#0073d8",
+				"variable": "--w3c-form-focus-shadow-color",
+				"alt-variable": "--w3c-bright-blue"
+			},
+			{
+				"color": "#0073d8",
+				"variable": "--w3c-autocomplete-selected-bg",
+				"alt-variable": "--w3c-bright-blue"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-autocomplete-selected-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "rgba(0, 0, 0, 0.256863)",
+				"variable": "--w3c-autocomplete-menu-shadow-color"
+			},
+			{
+				"color": "#f5f5f5",
+				"variable": "--w3c-multiselect-bg",
+				"alt-variable": "--w3c-light-gray"
+			},
+			{
+				"color": "rgba(0, 0, 0, 0.1)",
+				"variable": "--w3c-multiselect-hover-bg"
+			},
+			{
+				"color": "rgba(0, 0, 0, 0.42)",
+				"variable": "--w3c-multiselect-border-color"
+			},
+			{
+				"color": "#024488",
+				"variable": "--w3c-multiselect-tag-bg",
+				"alt-variable": "--w3c-royal-blue"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-multiselect-tag-color",
+				"alt-variable": "--w3c-white"
+			},
+			{
+				"color": "#baa1dd",
+				"variable": "--w3c-multiselect-focus-border-color",
+				"alt-variable": "--w3c-light-violet"
+			},
+			{
+				"color": "#6200ee",
+				"variable": "--w3c-multiselect-focus-shadow-color",
+				"alt-variable": "--w3c-violet"
+			}
+		]
+	},
+	{
+		"title": "Palette",
+		"colors": [
+			{
+				"color": "#000000",
+				"variable": "--w3c-black",
+				"alt-variable": "$black"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-off-black",
+				"alt-variable": "$off-black"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-white",
+				"alt-variable": "$white"
+			},
+			{
+				"color": "#f8f8fb",
+				"variable": "--w3c-mist-gray",
+				"alt-variable": "$mist-gray"
+			},
+			{
+				"color": "#f5f5f5",
+				"variable": "--w3c-light-gray",
+				"alt-variable": "$light-gray"
+			},
+			{
+				"color": "#f3f3f6",
+				"variable": "--w3c-cloud-gray",
+				"alt-variable": "$cloud-gray"
+			},
+			{
+				"color": "#cac9c9",
+				"variable": "--w3c-twiki-gray",
 				"alt-variable": "$twiki-gray"
 			},
 			{
 				"color": "#545454",
-				"variable": "$input-border-color",
-				"alt-variable": "$storm-gray",
-				"notes": "Use for form input borders"
-			}
-		]
-	},
-	{
-		"title": "Focus state",
-		"colors": [
-			{
-				"color": "#f9dc4a",
-				"variable": "$focus-color",
-				"alt-variable": "$yellow"
-			}
-		]
-	},
-	{
-		"title": "Notifications",
-		"colors": [
-			{
-				"color": "#002a56",
-				"variable": "$info-color",
-				"alt-variable": "$deep-blue",
-				"notes": "Border color for 'info' messages"
+				"variable": "--w3c-storm-gray",
+				"alt-variable": "$storm-gray"
 			},
 			{
-				"color": "#046704",
-				"variable": "$success-color",
-				"notes": "Use for 'success' messages"
+				"color": "#333333",
+				"variable": "--w3c-charcoal",
+				"alt-variable": "$charcoal"
 			},
 			{
-				"color": "#c28605",
-				"variable": "$warning-color",
-				"notes": "Border color for 'warning' messages"
+				"color": "#303030",
+				"variable": "--w3c-dark-gray",
+				"alt-variable": "$dark-gray"
+			},
+			{
+				"color": "#e93737",
+				"variable": "--w3c-red",
+				"alt-variable": "$red"
+			},
+			{
+				"color": "#ec7070",
+				"variable": "--w3c-light-red",
+				"alt-variable": "$light-red"
 			},
 			{
 				"color": "#a82615",
-				"variable": "$error-color",
-				"notes": "Use for 'error' messages"
-			}
-		]
-	},
-	{
-		"title": "Incubation theme colors",
-		"colors": [
+				"variable": "--w3c-dark-red",
+				"alt-variable": "$dark-red"
+			},
+			{
+				"color": "#fc7750",
+				"variable": "--w3c-coral",
+				"alt-variable": "$coral"
+			},
+			{
+				"color": "#f9dc4a",
+				"variable": "--w3c-yellow",
+				"alt-variable": "$yellow"
+			},
+			{
+				"color": "#c28605",
+				"variable": "--w3c-amber",
+				"alt-variable": "$amber"
+			},
+			{
+				"color": "#046704",
+				"variable": "--w3c-dark-green",
+				"alt-variable": "$dark-green"
+			},
+			{
+				"color": "#237978",
+				"variable": "--w3c-teal-green",
+				"alt-variable": "$teal-green"
+			},
+			{
+				"color": "#1bc0d7",
+				"variable": "--w3c-aqua",
+				"alt-variable": "$aqua"
+			},
+			{
+				"color": "#0073d8",
+				"variable": "--w3c-bright-blue",
+				"alt-variable": "$blue"
+			},
+			{
+				"color": "#649bc5",
+				"variable": "--w3c-sky-blue",
+				"alt-variable": "$sky-blue"
+			},
+			{
+				"color": "#cbe0fb",
+				"variable": "--w3c-light-blue",
+				"alt-variable": "$light-blue"
+			},
+			{
+				"color": "#005a9c",
+				"variable": "--w3c-blue",
+				"alt-variable": "$w3c-blue",
+				"notes": "Main brand color"
+			},
+			{
+				"color": "#024488",
+				"variable": "--w3c-royal-blue",
+				"alt-variable": "$royal-blue"
+			},
+			{
+				"color": "#002a56",
+				"variable": "--w3c-deep-blue",
+				"alt-variable": "$deep-blue"
+			},
+			{
+				"color": "#75336c",
+				"variable": "--w3c-purple",
+				"alt-variable": "$purple"
+			},
+			{
+				"color": "#6200ee",
+				"variable": "--w3c-violet",
+				"alt-variable": "$violet"
+			},
+			{
+				"color": "#baa1dd",
+				"variable": "--w3c-light-violet",
+				"alt-variable": "$light-violet"
+			},
+			{
+				"color": "#ddb0c8",
+				"variable": "--w3c-pink",
+				"alt-variable": "$pink"
+			},
 			{
 				"color": "#9d3718",
-				"variable": "$terracotta",
-				"notes": "Incubation subsite main color. Replaces $w3c-blue"
+				"variable": "--w3c-terracotta",
+				"alt-variable": "$terracotta",
+				"notes": "Incubation subsite main color"
 			},
 			{
 				"color": "#ca400d",
-				"variable": "$rust",
+				"variable": "--w3c-rust",
+				"alt-variable": "$rust",
 				"notes": "Incubation subsite navigation bottom border"
 			},
 			{
 				"color": "#102b43",
-				"variable": "$midnight",
-				"notes": "Incubation subsite dark/hover color. Replaces $deep-blue"
+				"variable": "--w3c-midnight",
+				"alt-variable": "$midnight",
+				"notes": "Incubation subsite dark/hover color"
 			},
 			{
 				"color": "#f4f0e7",
-				"variable": "$sand",
-				"notes": "Incubation subsite light tint. Replaces $light-blue"
-			}
-		]
-	},
-	{
-		"title": "All theme colors",
-		"colors": [
-			{
-				"color": "#e93737",
-				"variable": "$red"
-			},
-			{
-				"color": "#ec7070",
-				"variable": "$light-red"
-			},
-			{
-				"color": "#fc7750",
-				"variable": "$coral"
-			},
-			{
-				"color": "#fea78d",
-				"variable": "$light-coral"
-			},
-			{
-				"color": "#f9dc4a",
-				"variable": "$yellow"
-			},
-			{
-				"color": "#0a4343",
-				"variable": "$deep-green"
-			},
-			{
-				"color": "#237978",
-				"variable": "$teal-green"
-			},
-			{
-				"color": "#1bc0d7",
-				"variable": "$aqua"
-			},
-			{
-				"color": "#cbe0fb",
-				"variable": "$light-blue"
-			},
-			{
-				"color": "#005a9c",
-				"variable": "$w3c-blue",
-				"notes": "Main brand color"
-			},
-			{
-				"color": "#002a56",
-				"variable": "$deep-blue"
-			},
-			{
-				"color": "#75336c",
-				"variable": "$purple"
-			},
-			{
-				"color": "#ddb0c8",
-				"variable": "$pink"
-			},
-			{
-				"color": "#eeccdc",
-				"variable": "$light-pink"
-			},
-			{
-				"color": "#000000",
-				"variable": "$black"
-			},
-			{
-				"color": "#111111",
-				"variable": "$off-black"
-			},
-			{
-				"color": "#545454",
-				"variable": "$storm-gray"
-			},
-			{
-				"color": "#cac9c9",
-				"variable": "$twiki-gray"
-			},
-			{
-				"color": "#f8f8fb",
-				"variable": "$mist-gray"
-			},
-			{
-				"color": "#fafafa",
-				"variable": "$off-white"
-			},
-			{
-				"color": "#ffffff",
-				"variable": "$white"
+				"variable": "--w3c-sand",
+				"alt-variable": "$sand",
+				"notes": "Incubation subsite light tint"
 			}
 		]
 	}
