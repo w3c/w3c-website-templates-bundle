@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 summary {
-	color: $link-color;
+	color: var(--w3c-link-color);
 	cursor: pointer;
 	display: inline-block;
     padding-block: rem(10);
@@ -30,7 +30,7 @@ summary {
 	}
 
 	&:hover {
-		color: $link-color--hover;
+		color: var(--w3c-link-hover-color);
 	}
 
 	span {
@@ -39,9 +39,9 @@ summary {
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: var(--w3c-focus-bg);
+		background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+		color: var(--w3c-focus-color);
 	}
 
 	&:focus span {

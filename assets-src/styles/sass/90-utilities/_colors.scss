@@ -9,48 +9,48 @@
  */
 .u-bg-active.u-bg-active {
 
-	background-color: $coral;
-	border-color: $coral;
-	color: $off-black;
+	background-color: var(--w3c-active-bg);
+	border-color: var(--w3c-active-bg);
+	color: var(--w3c-active-color);
 
 }
 
 .u-bg-category.u-bg-category {
 
-	background-color: $purple;
-	border-color: $purple;
-	color: $white;
+	background-color: var(--w3c-category-bg);
+	border-color: var(--w3c-category-bg);
+	color: var(--w3c-category-color);
 
 }
 
 .u-bg-error.u-bg-error {
 
-	background-color: $error-color;
-	border-color: $error-color;
-	color: $white;
+	background-color: var(--w3c-error-bg);
+	border-color: var(--w3c-error-color);
+	color: var(--w3c-inverse-color);
 
 }
 
 .u-bg-info.u-bg-info {
 
-	background-color: $info-color;
-	border-color: $info-color;
-	color: $white;
+	background-color: var(--w3c-info-bg);
+	border-color: var(--w3c-info-color);
+	color: var(--w3c-inverse-color);
 
 }
 
 .u-bg-success.u-bg-success {
 
-	background-color: $success-color;
-	border-color: $success-color;
-	color: $white;
+	background-color: var(--w3c-success-bg);
+	border-color: var(--w3c-success-color);
+	color: var(--w3c-inverse-color);
 
 }
 
 .u-bg-warning.u-bg-warning {
-	background-color: $warning-color;
-	border-color: $warning-color;
-	color: $off-black;
+	background-color: var(--w3c-warning-bg);
+	border-color: var(--w3c-warning-color);
+	color: var(--w3c-body-color);
 }
 
 
@@ -60,40 +60,40 @@
  */
 .u-color-draft.u-color-draft {
 
-	background-color: $white;
-	border-color: $off-black;
-	color: $off-black;
+	background-color: var(--w3c-body-bg);
+	border-color: var(--w3c-body-color);
+	color: var(--w3c-body-color);
 
 }
 
 .u-color-error.u-color-error {
 
-	background-color: $white;
-	border-color: $error-color;
-	color: $error-color;
+	background-color: var(--w3c-body-bg);
+	border-color: var(--w3c-error-color);
+	color: var(--w3c-error-color);
 
 }
 
 .u-color-info.u-color-info {
 
-	background-color: $white;
-	border-color: $info-color;
-	color: $info-color;
+	background-color: var(--w3c-body-bg);
+	border-color: var(--w3c-info-color);
+	color: var(--w3c-info-color);
 
 }
 
 .u-color-success.u-color-success {
 
-	background-color: $white;
-	border-color: $success-color;
-	color: $success-color;
+	background-color: var(--w3c-body-bg);
+	border-color: var(--w3c-success-color);
+	color: var(--w3c-success-color);
 
 }
 
 .u-color-warning.u-color-warning {
 
-	background-color: $white;
-	border-color: $warning-color;
-	color: $off-black;
+	background-color: var(--w3c-body-bg);
+	border-color: var(--w3c-warning-color);
+	color: var(--w3c-body-color);
 
 }

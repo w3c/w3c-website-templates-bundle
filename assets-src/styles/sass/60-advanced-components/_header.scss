@@ -9,7 +9,7 @@
 	position: relative;
 
 	&::before {
-		background-color: $w3c-blue;
+		background-color: var(--w3c-primary-bg);
         block-size: rem(3);
 		inset-block-end: rem(-2);
 		content:'';
@@ -20,9 +20,9 @@
 	}
 
 	&.js-has-msg::after {
-		background-color: $red;
+		background-color: var(--w3c-badge-bg);
         block-size: 15px;
-		border: solid 3px $white;
+		border: solid 3px var(--w3c-body-bg);
 		border-radius: 50%;
 		content: '';
         inline-size: 15px;
@@ -40,8 +40,9 @@
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			border-color: $black;
+			background-color: var(--w3c-focus-bg);
+			border-color: var(--w3c-focus-border-color);
+			color: var(--w3c-focus-color);
 		}
 
 		&:focus:hover::before {
@@ -83,9 +84,10 @@
 }
 
 .account-menu {
-	background-color: $white;
-	border: solid 1px $border-color;
-	box-shadow: 0 8px 16px 0 rgba(55,70,95,0.07);
+	background-color: var(--w3c-body-bg);
+	border: solid 1px var(--w3c-border-color);
+	box-shadow: 0 8px 16px 0 var(--w3c-shadow-color-sm);
+	color: var(--w3c-body-color);
     inline-size: rem(250);
     inset-block-start: 100%;
     max-inline-size: calc(100% - 10vw);

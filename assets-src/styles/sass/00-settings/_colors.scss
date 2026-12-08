@@ -51,6 +51,24 @@ $storm-gray: #545454;
 $twiki-gray: #cac9c9;
 $mist-gray: #f8f8fb;
 
+/**
+Additional palette colors. They used to be hard-coded in components or in the
+semantic variables below.
+ */
+$light-gray: #f5f5f5;
+$cloud-gray: #f3f3f6;
+$ash-gray: #cecdcd;
+$charcoal: #333;
+$dark-gray: #303030;
+$slate: #37465f;
+$royal-blue: #024488;
+$sky-blue: #649bc5;
+$violet: #6200ee;
+$light-violet: #baa1dd;
+$dark-green: #046704;
+$amber: #c28605;
+$dark-red: #a82615;
+
 
 /**
 Incubation theme colors.
@@ -75,10 +93,10 @@ $link-color:                    $w3c-blue;
 $link-color--visited:           $purple;
 $link-color--hover:             $deep-blue;
 
-$success-color:                 #046704;
+$success-color:                 $dark-green;
 $info-color:                    $deep-blue;
-$warning-color:                 #c28605;
-$error-color:                   #a82615;
+$warning-color:                 $amber;
+$error-color:                   $dark-red;
 
 
 /**

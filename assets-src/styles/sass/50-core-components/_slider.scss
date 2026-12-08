@@ -3,7 +3,8 @@
 \*------------------------------------*/
 
 .component--slider {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 	padding-block: rem(50);
 
 	h2 {

@@ -23,7 +23,8 @@
 }
 
 .global-nav__inner > ul {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
+	color: var(--w3c-body-color);
 	display: flex;
 	flex-basis: 100%;
 	flex-wrap: wrap;
@@ -51,7 +52,7 @@ li.top-nav-item + li.top-nav-item {
 }
 
 .global-nav__inner .top-nav-item {
-	border-block-end: solid 1px $border-color;
+	border-block-end: solid 1px var(--w3c-border-color);
 	flex-basis: 100%;
 
 	@include mq($bp-lap) {
@@ -61,7 +62,7 @@ li.top-nav-item + li.top-nav-item {
 }
 
 .nav-link {
-	color: $off-black;
+	color: var(--w3c-body-color);
 	display: block;
 	padding: rem(10) 0;
 	position: relative;
@@ -95,8 +96,8 @@ li.top-nav-item + li.top-nav-item {
 
 .logo-link {
 	&:focus {
-		box-shadow: 0 0 0 3px $black;
-		outline: solid 3px $focus-color;
+		box-shadow: 0 0 0 3px var(--w3c-emphasis-color);
+		outline: solid 3px var(--w3c-focus-ring-color);
 		outline-offset: 3px;
 	}
 
@@ -104,7 +105,7 @@ li.top-nav-item + li.top-nav-item {
 		position: relative;
 
 		&::before {
-			background-color: $w3c-blue;
+			background-color: var(--w3c-primary-bg);
             block-size: rem(3);
 			content:'';
 			display: none;
@@ -122,7 +123,7 @@ li.top-nav-item + li.top-nav-item {
 
 .icon-link {
 	align-items: center;
-	color: $off-black;
+	color: var(--w3c-body-color);
 	display: flex;
 	min-block-size: rem(44);
 	text-decoration: none !important;
@@ -140,13 +141,13 @@ li.top-nav-item + li.top-nav-item {
 
 	&:visited,
 	&:hover {
-		color: $off-black !important;
+		color: var(--w3c-body-color) !important;
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: var(--w3c-focus-bg);
+		background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+		color: var(--w3c-focus-color);
 	}
 
 	.hide-at-max-width {
@@ -185,7 +186,7 @@ li.top-nav-item + li.top-nav-item {
 		white-space: nowrap;
 
 		&::before {
-			background-color: $w3c-blue;
+			background-color: var(--w3c-primary-bg);
             block-size: rem(3);
 			content:'';
 			display: none;
@@ -200,9 +201,9 @@ li.top-nav-item + li.top-nav-item {
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-			color: $black;
+			background-color: var(--w3c-focus-bg);
+			background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+			color: var(--w3c-focus-color);
 		}
 
 		&:focus:hover::before {
@@ -217,9 +218,10 @@ li.top-nav-item + li.top-nav-item {
 
 #archive-nav ul,
 #category-nav ul {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
     block-size: rem(180);
-	border: solid 1px $border-color;
+	border: solid 1px var(--w3c-border-color);
+	color: var(--w3c-body-color);
 	overflow: auto;
 
 	a {

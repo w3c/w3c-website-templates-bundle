@@ -3,8 +3,8 @@
 \*------------------------------------*/
 
 .crosslinks {
-	background-color: $deep-blue;
-	color: $white;
+	background-color: var(--w3c-inverse-bg);
+	color: var(--w3c-inverse-color);
 	padding-block: rem(50);
 }
 
@@ -25,11 +25,11 @@
 	a:visited,
 	a:hover,
 	a:active {
-		color: $white;
+		color: var(--w3c-inverse-color);
 	}
 
 	a:focus {
-		color: $off-black;
+		color: var(--w3c-body-color);
 	}
 }
 
@@ -69,9 +69,9 @@
 }
 
 .crosslinks .card {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
 	border-radius: rem(4);
-	color: $off-black;
+	color: var(--w3c-body-color);
 	overflow: hidden;
 }
 

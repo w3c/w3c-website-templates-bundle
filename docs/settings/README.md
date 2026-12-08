@@ -12,6 +12,34 @@ The `$text-measure` variable is used to limit the maximum line length of text co
 
 A limited range of prototyping colors, a custom color palette specific to your project, and common social media brand colors.
 
+### CSS custom properties
+
+Components do not use the Sass palette directly. `core.css` declares every color as a CSS custom property on `:root` (source: `assets-src/styles/sass/00-settings/_color-variables.scss`), in two layers:
+
+1. **Palette**: generic names for every color, with values from the Sass palette above: `--w3c-white`, `--w3c-blue`, `--w3c-deep-blue`, `--w3c-twiki-gray`, ... Colors that need transparency also have a channel variable (`--w3c-slate-rgb`), used as `rgba(var(--w3c-slate-rgb), .12)`.
+2. **Elements**: variables named after what they style, referencing the palette: `--w3c-body-color`, `--w3c-body-bg`, `--w3c-link-color`, `--w3c-focus-bg`, `--w3c-button-bg`, `--w3c-button-hover-bg`, `--w3c-error-color`, ... Rules in the stylesheets only use this layer:
+
+```scss
+.card {
+    background-color: var(--w3c-body-bg);
+    border: solid 1px var(--w3c-border-color);
+    color: var(--w3c-body-color);
+}
+```
+
+Any rule that sets a `background-color` must also set a `color`, so that the text stays readable whatever colors are used.
+
+To change colors, load a stylesheet after `core.css` and `advanced.css` that overrides variables on `:root`. Override an element variable to change one thing, or a palette variable to change a color everywhere it is used:
+
+```css
+:root {
+    --w3c-blue: #9d3718;          /* every use of this blue */
+    --w3c-banner-bg: #f4f0e7;     /* only the banner */
+}
+```
+
+SVG files loaded with `<img>` or `url()` cannot read these properties and keep their own fills.
+
 ### Color contrast
 
 Make sure that the contrast ratio of text and interactive elements on your site meets the requirements of **<dfn id="wcag"><abbr title="Web Content Accessibility Guidelines">WCAG</abbr></dfn> 2.2** as paraphrased in the following sections. An ideal contrast range to meet all requirements is 7:1 - 15:1. Higher contrast ratios can be triggering for some people.

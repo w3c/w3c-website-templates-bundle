@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .global-footer {
-	border-block-start: solid 1px $border-color;
+	border-block-start: solid 1px var(--w3c-border-color);
     padding-block: rem(20) rem(25);
 
 	a,
@@ -12,12 +12,12 @@
 	}
 
 	a {
-		color: $off-black;
+		color: var(--w3c-body-color);
 
 		&:visited,
 		&:hover,
 		&:active {
-			color: $off-black;
+			color: var(--w3c-body-color);
 		}
 	}
 }
@@ -57,8 +57,9 @@
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
+			background-color: var(--w3c-focus-bg);
+			background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+			color: var(--w3c-focus-color);
 		}
 	}
 }

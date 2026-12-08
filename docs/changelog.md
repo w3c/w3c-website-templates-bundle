@@ -1,5 +1,18 @@
 # Changelog
 
+## December 2026
+
+### Colors are now CSS custom properties
+
+Colors are exposed as CSS custom properties on `:root` in `core.css`, in two layers, following [Bootstrap's approach](https://getbootstrap.com/docs/6.0/getting-started/css-variables/):
+
+1. **Palette**: every color with a generic name (`--w3c-white`, `--w3c-blue`, `--w3c-twiki-gray`, ...). The values come from the Sass palette.
+2. **Elements**: variables named after what they style (`--w3c-body-bg`, `--w3c-link-color`, `--w3c-button-bg`, `--w3c-focus-bg`, ...). They reference the palette.
+
+The CSS rules only use the element variables, so `core.css` and `advanced.css` look the same as before, and a stylesheet loaded after them can override the variables (see [Settings](settings/README.md#css-custom-properties)). Every rule that sets a background color now also sets a text color. Decorative pseudo-elements (`::before`/`::after` bars and dots) are the exception, since they hold no text.
+
+The Sass palette variables are still available. New palette colors were added for values that were hard-coded in components (`$light-gray`, `$cloud-gray`, `$ash-gray`, `$charcoal`, `$dark-gray`, `$slate`, `$royal-blue`, `$sky-blue`, `$violet`, `$light-violet`, `$dark-green`, `$amber`, `$dark-red`).
+
 ## November 2026
 
 ### New incubation theme colors
