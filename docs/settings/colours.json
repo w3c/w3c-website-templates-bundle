@@ -625,26 +625,6 @@
 			{
 				"color": "#eeccdc",
 				"variable": "--w3c-light-pink"
-			},
-			{
-				"color": "#9d3718",
-				"variable": "--w3c-terracotta",
-				"notes": "Incubation subsite main color"
-			},
-			{
-				"color": "#ca400d",
-				"variable": "--w3c-rust",
-				"notes": "Incubation subsite navigation bottom border"
-			},
-			{
-				"color": "#102b43",
-				"variable": "--w3c-midnight",
-				"notes": "Incubation subsite dark/hover color"
-			},
-			{
-				"color": "#f4f0e7",
-				"variable": "--w3c-sand",
-				"notes": "Incubation subsite light tint"
 			}
 		]
 	}
