@@ -2,6 +2,10 @@
 
 ## December 2026
 
+### Incubation theme stylesheet
+
+`theme-incubation.css` (source: `assets-src/styles/sass/95-themes/_incubation.scss`) gives the incubation subsite its identity. Load it after `core.css` and `advanced.css`: it only overrides element variables (`--w3c-link-color`, `--w3c-primary-bg`, `--w3c-heading-color`, `--w3c-banner-bg`, `--w3c-global-nav-bg`, ...) and leaves the palette untouched. It also declares the four palette colors specific to the incubation subsite (`--w3c-terracotta`, `--w3c-rust`, `--w3c-midnight`, `--w3c-sand`), which are not part of the default palette.
+
 ### Colors are now CSS custom properties
 
 Colors are exposed as CSS custom properties on `:root` in `core.css`, in two layers, following [Bootstrap's approach](https://getbootstrap.com/docs/6.0/getting-started/css-variables/):

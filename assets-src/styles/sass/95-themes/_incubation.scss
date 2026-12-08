@@ -1,0 +1,35 @@
+/*------------------------------------*\
+    #Incubation theme
+
+    Color scheme of the incubation subsite. Overrides the element variables
+    declared in 00-settings/_color-variables.scss and adds the palette colors
+    of the theme. The default palette variables are never overridden. Load this
+    stylesheet after core.css and advanced.css.
+\*------------------------------------*/
+
+/* Palette colors specific to this theme */
+:root {
+    --w3c-terracotta: #9d3718;
+    --w3c-rust: #ca400d;
+    --w3c-midnight: #102b43;
+    --w3c-sand: #f4f0e7;
+}
+
+/* Element variables */
+:root {
+    --w3c-link-color: var(--w3c-terracotta);
+    --w3c-link-hover-color: var(--w3c-midnight);
+    --w3c-primary-color: var(--w3c-terracotta);
+    --w3c-primary-bg: var(--w3c-terracotta);
+    --w3c-primary-subtle-bg: var(--w3c-sand);
+    --w3c-inverse-bg: var(--w3c-midnight);
+    --w3c-info-color: var(--w3c-midnight);
+    --w3c-info-bg: var(--w3c-midnight);
+    --w3c-event-talk-color: var(--w3c-midnight);
+    --w3c-heading-color: var(--w3c-terracotta);
+    --w3c-banner-bg: var(--w3c-terracotta);
+    --w3c-banner-color: var(--w3c-white);
+    --w3c-banner-link-color: var(--w3c-white);
+    --w3c-global-nav-bg: var(--w3c-sand);
+    --w3c-global-nav-border: 4px solid var(--w3c-rust);
+}
