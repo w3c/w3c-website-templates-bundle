@@ -290,6 +290,21 @@
 				"alt-variable": "--w3c-body-color"
 			},
 			{
+				"color": "#000000",
+				"variable": "--w3c-heading-color",
+				"alt-variable": "--w3c-black"
+			},
+			{
+				"color": "#ffffff",
+				"variable": "--w3c-global-nav-bg",
+				"alt-variable": "--w3c-body-bg"
+			},
+			{
+				"color": "#111111",
+				"variable": "--w3c-global-nav-color",
+				"alt-variable": "--w3c-body-color"
+			},
+			{
 				"color": "#cbe0fb",
 				"variable": "--w3c-banner-bg",
 				"alt-variable": "--w3c-light-blue"

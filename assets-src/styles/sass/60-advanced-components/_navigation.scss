@@ -63,13 +63,18 @@
 }
 
 #global-nav {
+	background-color: var(--w3c-global-nav-bg);
+	border-block-end: var(--w3c-global-nav-border);
+	color: var(--w3c-global-nav-color);
 	position: relative;
 	z-index: 2;
 }
 
 .global-nav__inner > ul {
+	background-color: var(--w3c-global-nav-bg);
 	border-block-end: solid 1px var(--w3c-border-color);
 	box-shadow: 0 8px 16px -5px var(--w3c-shadow-color-sm);
+	color: var(--w3c-global-nav-color);
 	display: flex;
 	flex-basis: 100%;
 	flex-wrap: wrap;
