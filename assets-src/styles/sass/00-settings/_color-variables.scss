@@ -5,7 +5,6 @@
     Bootstrap does it.
 
     1. Palette: every color, with a generic name (--w3c-white, --w3c-blue).
-       Values come from the Sass palette in _colors.scss.
     2. Elements: variables named after what they style (--w3c-body-bg,
        --w3c-link-color, --w3c-button-bg). They reference the palette and are
        the only ones used by the CSS rules.
@@ -19,45 +18,49 @@
 
 :root {
     /* 1. Palette */
-    --w3c-black: #{$black};
-    --w3c-off-black: #{$off-black};
-    --w3c-white: #{$white};
-    --w3c-mist-gray: #{$mist-gray};
-    --w3c-light-gray: #{$light-gray};
-    --w3c-cloud-gray: #{$cloud-gray};
-    --w3c-twiki-gray: #{$twiki-gray};
-    --w3c-storm-gray: #{$storm-gray};
-    --w3c-charcoal: #{$charcoal};
-    --w3c-dark-gray: #{$dark-gray};
-    --w3c-red: #{$red};
-    --w3c-light-red: #{$light-red};
-    --w3c-dark-red: #{$dark-red};
-    --w3c-coral: #{$coral};
-    --w3c-yellow: #{$yellow};
-    --w3c-amber: #{$amber};
-    --w3c-dark-green: #{$dark-green};
-    --w3c-teal-green: #{$teal-green};
-    --w3c-aqua: #{$aqua};
-    --w3c-bright-blue: #{$blue};
-    --w3c-sky-blue: #{$sky-blue};
-    --w3c-light-blue: #{$light-blue};
-    --w3c-blue: #{$w3c-blue};
-    --w3c-royal-blue: #{$royal-blue};
-    --w3c-deep-blue: #{$deep-blue};
-    --w3c-purple: #{$purple};
-    --w3c-violet: #{$violet};
-    --w3c-light-violet: #{$light-violet};
-    --w3c-pink: #{$pink};
-    --w3c-terracotta: #{$terracotta};
-    --w3c-rust: #{$rust};
-    --w3c-midnight: #{$midnight};
-    --w3c-sand: #{$sand};
+    --w3c-black: #000;
+    --w3c-off-black: #111;
+    --w3c-white: #fff;
+    --w3c-mist-gray: #f8f8fb;
+    --w3c-light-gray: #f5f5f5;
+    --w3c-cloud-gray: #f3f3f6;
+    --w3c-twiki-gray: #cac9c9;
+    --w3c-storm-gray: #545454;
+    --w3c-charcoal: #333;
+    --w3c-dark-gray: #303030;
+    --w3c-red: #e93737;
+    --w3c-light-red: #ec7070;
+    --w3c-dark-red: #a82615;
+    --w3c-coral: #fc7750;
+    --w3c-light-coral: #fea78d;
+    --w3c-yellow: #f9dc4a;
+    --w3c-amber: #c28605;
+    --w3c-dark-green: #046704;
+    --w3c-deep-green: #0a4343;
+    --w3c-teal-green: #237978;
+    --w3c-aqua: #1bc0d7;
+    --w3c-bright-blue: #0073d8;
+    --w3c-sky-blue: #649bc5;
+    --w3c-light-blue: #cbe0fb;
+    --w3c-blue: #005a9c;
+    --w3c-royal-blue: #024488;
+    --w3c-deep-blue: #002a56;
+    --w3c-purple: #75336c;
+    --w3c-violet: #6200ee;
+    --w3c-light-violet: #baa1dd;
+    --w3c-pink: #ddb0c8;
+    --w3c-light-pink: #eeccdc;
+    --w3c-terracotta: #9d3718;
+    --w3c-rust: #ca400d;
+    --w3c-midnight: #102b43;
+    --w3c-sand: #f4f0e7;
 
-    /* Channels, for colors with transparency: rgba(var(--w3c-slate-rgb), .5) */
-    --w3c-black-rgb: #{red($black)}, #{green($black)}, #{blue($black)};
-    --w3c-slate-rgb: #{red($slate)}, #{green($slate)}, #{blue($slate)};
-    --w3c-storm-gray-rgb: #{red($storm-gray)}, #{green($storm-gray)}, #{blue($storm-gray)};
-    --w3c-ash-gray-rgb: #{red($ash-gray)}, #{green($ash-gray)}, #{blue($ash-gray)};
+    /* Channels (red, green, blue) for colors with transparency, used as
+       rgba(var(--w3c-slate-rgb), .5) */
+    --w3c-black-rgb: 0, 0, 0;
+    --w3c-slate-rgb: 55, 70, 95;
+    --w3c-storm-gray-rgb: 84, 84, 84;
+    --w3c-ash-gray-rgb: 206, 205, 205;
 
 
     /* 2. Elements */

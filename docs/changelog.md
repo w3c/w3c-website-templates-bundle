@@ -11,7 +11,7 @@ Colors are exposed as CSS custom properties on `:root` in `core.css`, in two lay
 
 The CSS rules only use the element variables, so `core.css` and `advanced.css` look the same as before, and a stylesheet loaded after them can override the variables (see [Settings](settings/README.md#css-custom-properties)). Every rule that sets a background color now also sets a text color. Decorative pseudo-elements (`::before`/`::after` bars and dots) are the exception, since they hold no text.
 
-The Sass palette variables are still available. New palette colors were added for values that were hard-coded in components (`$light-gray`, `$cloud-gray`, `$ash-gray`, `$charcoal`, `$dark-gray`, `$slate`, `$royal-blue`, `$sky-blue`, `$violet`, `$light-violet`, `$dark-green`, `$amber`, `$dark-red`).
+The Sass color variables (`$w3c-blue`, `$twiki-gray`, `$focus-color`, ...) and `_colors.scss` have been removed: the palette values now live in `_color-variables.scss`. Colors that were hard-coded in components (`#024488`, `#333`, ...) are now part of the palette. The prototyping colors and the social media colors, none of which were used, were dropped.
 
 ## November 2026
 

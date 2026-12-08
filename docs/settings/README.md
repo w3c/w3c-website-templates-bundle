@@ -1,6 +1,6 @@
 # Settings
 
-This is where you will find global Sass variables such as colors, fonts and typesetting, and breakpoint variables used within media queries.
+This is where you will find global settings: colors (as CSS custom properties), Sass variables for fonts and typesetting, and breakpoint variables used within media queries.
 
 ## Breakpoints
 
@@ -10,13 +10,13 @@ The `$text-measure` variable is used to limit the maximum line length of text co
 
 ## Colors
 
-A limited range of prototyping colors, a custom color palette specific to your project, and common social media brand colors.
+The color palette of the project, and the variables that apply it to elements.
 
 ### CSS custom properties
 
-Components do not use the Sass palette directly. `core.css` declares every color as a CSS custom property on `:root` (source: `assets-src/styles/sass/00-settings/_color-variables.scss`), in two layers:
+Colors are CSS custom properties, not Sass variables. `core.css` declares every color as a CSS custom property on `:root` (source: `assets-src/styles/sass/00-settings/_color-variables.scss`), in two layers:
 
-1. **Palette**: generic names for every color, with values from the Sass palette above: `--w3c-white`, `--w3c-blue`, `--w3c-deep-blue`, `--w3c-twiki-gray`, ... Colors that need transparency also have a channel variable (`--w3c-slate-rgb`), used as `rgba(var(--w3c-slate-rgb), .12)`.
+1. **Palette**: generic names for every color, `--w3c-white`, `--w3c-blue`, `--w3c-deep-blue`, `--w3c-twiki-gray`, ... Colors that need transparency also have a channel variable (`--w3c-slate-rgb`), used as `rgba(var(--w3c-slate-rgb), .12)`.
 2. **Elements**: variables named after what they style, referencing the palette: `--w3c-body-color`, `--w3c-body-bg`, `--w3c-link-color`, `--w3c-focus-bg`, `--w3c-button-bg`, `--w3c-button-hover-bg`, `--w3c-error-color`, ... Rules in the stylesheets only use this layer:
 
 ```scss
@@ -69,9 +69,9 @@ Choose whichever you prefer from the following list:
 
 ### Color palette
 
-It is advisable to use the Sass variables provided, rather than copying the hexadecimal (hex) color values. This will ensure that, in the event of a CSS update, your site will continue to use the most recent color palette.
+It is advisable to use the CSS variables provided, rather than copying the hexadecimal (hex) color values. This will ensure that, in the event of a CSS update, your site will continue to use the most recent color palette.
 
-Only use the variables in the context they’re designed for. In all other cases, you should reference the color palette directly. For example, `$blue` is used as the default link color; if you want to use it for an additional purpose you should use `$blue` rather than `$link-color`.
+Only use the element variables in the context they’re designed for. In all other cases, you should reference the palette directly. For example, `--w3c-blue` is used as the default link color; if you want to use it for an additional purpose you should use `--w3c-blue` rather than `--w3c-link-color`.
 
 <colors src="settings/colours.json" />
 
