@@ -29,12 +29,12 @@ Colors are CSS custom properties, not Sass variables. `core.css` declares every 
 
 Any rule that sets a `background-color` must also set a `color`, so that the text stays readable whatever colors are used.
 
-To change colors, load a stylesheet after `core.css` and `advanced.css` that overrides variables on `:root`. Override an element variable to change one thing, or a palette variable to change a color everywhere it is used:
+The palette is fixed: `--w3c-blue` is always blue, so never override a palette variable. To change colors, load a stylesheet after `core.css` and `advanced.css` that overrides the element variables on `:root`, pointing them to other palette colors or to new values:
 
 ```css
 :root {
-    --w3c-blue: #9d3718;          /* every use of this blue */
-    --w3c-banner-bg: #f4f0e7;     /* only the banner */
+    --w3c-link-color: var(--w3c-deep-blue);
+    --w3c-banner-bg: #f4f0e7;
 }
 ```
 
