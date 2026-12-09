@@ -305,6 +305,11 @@
 				"alt-variable": "--w3c-body-color"
 			},
 			{
+				"color": "#ffffff",
+				"variable": "--w3c-global-nav-border-color",
+				"alt-variable": "--w3c-global-nav-bg"
+			},
+			{
 				"color": "#cbe0fb",
 				"variable": "--w3c-banner-bg",
 				"alt-variable": "--w3c-light-blue"

@@ -64,7 +64,7 @@
 
 #global-nav {
 	background-color: var(--w3c-global-nav-bg);
-	border-block-end: var(--w3c-global-nav-border);
+	border-block-end: solid 4px var(--w3c-global-nav-border-color);
 	color: var(--w3c-global-nav-color);
 	position: relative;
 	z-index: 2;
