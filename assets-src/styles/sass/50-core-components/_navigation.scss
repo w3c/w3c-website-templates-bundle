@@ -97,7 +97,7 @@ li.top-nav-item + li.top-nav-item {
 .logo-link {
 	&:focus {
 		box-shadow: 0 0 0 3px var(--w3c-emphasis-color);
-		outline: solid 3px var(--w3c-focus-ring-color);
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 3px;
 	}
 

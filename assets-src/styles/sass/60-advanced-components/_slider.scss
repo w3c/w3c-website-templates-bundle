@@ -9,7 +9,7 @@
 		overflow: hidden;
 
 		&:focus-within {
-			box-shadow: 0 0 0 3px var(--w3c-focus-ring-color);
+			box-shadow: 0 0 0 3px var(--w3c-focus-outline-color);
 			outline: rem(2) solid var(--w3c-body-color);
 			outline-offset: rem(-2);
 		}
@@ -85,7 +85,7 @@
 		&:focus {
 			background-color: var(--w3c-body-bg);
 			border-color: var(--w3c-emphasis-color);
-			box-shadow: 0 0 0 3px var(--w3c-focus-ring-color);
+			box-shadow: 0 0 0 3px var(--w3c-focus-outline-color);
 			color: var(--w3c-body-color);
 		}
 	}

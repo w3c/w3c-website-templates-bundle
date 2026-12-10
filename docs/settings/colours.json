@@ -79,7 +79,7 @@
 			},
 			{
 				"color": "#f9dc4a",
-				"variable": "--w3c-focus-ring-color",
+				"variable": "--w3c-focus-outline-color",
 				"alt-variable": "--w3c-yellow"
 			}
 		]
@@ -432,6 +432,16 @@
 		"colors": [
 			{
 				"color": "#545454",
+				"variable": "--w3c-field-hint-color",
+				"alt-variable": "--w3c-secondary-color"
+			},
+			{
+				"color": "#545454",
+				"variable": "--w3c-required-color",
+				"alt-variable": "--w3c-secondary-color"
+			},
+			{
+				"color": "#545454",
 				"variable": "--w3c-progress-color",
 				"alt-variable": "--w3c-storm-gray"
 			},
@@ -442,7 +452,7 @@
 			},
 			{
 				"color": "#0073d8",
-				"variable": "--w3c-form-focus-shadow-color",
+				"variable": "--w3c-focus-shadow-color",
 				"alt-variable": "--w3c-bright-blue"
 			},
 			{

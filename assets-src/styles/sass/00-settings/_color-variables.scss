@@ -79,7 +79,7 @@
     --w3c-focus-bg: var(--w3c-yellow);
     --w3c-focus-color: var(--w3c-black);
     --w3c-focus-border-color: var(--w3c-black);
-    --w3c-focus-ring-color: var(--w3c-yellow);
+    --w3c-focus-outline-color: var(--w3c-yellow);
 
     /* Fills: primary, subtle and inverse */
     --w3c-primary-color: var(--w3c-blue);
@@ -158,9 +158,11 @@
     --w3c-event-workshop-color: var(--w3c-red);
 
     /* Forms and widgets */
+    --w3c-field-hint-color: var(--w3c-secondary-color);
+    --w3c-required-color: var(--w3c-secondary-color);
     --w3c-progress-color: var(--w3c-storm-gray);
     --w3c-progress-complete-color: var(--w3c-teal-green);
-    --w3c-form-focus-shadow-color: var(--w3c-bright-blue);
+    --w3c-focus-shadow-color: var(--w3c-bright-blue);
     --w3c-autocomplete-selected-bg: var(--w3c-bright-blue);
     --w3c-autocomplete-selected-color: var(--w3c-white);
     --w3c-autocomplete-menu-shadow-color: rgba(var(--w3c-black-rgb), 0.256863);

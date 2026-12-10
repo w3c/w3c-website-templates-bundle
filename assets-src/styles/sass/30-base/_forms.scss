@@ -110,7 +110,7 @@ label,
 
 .field-hint {
 	font-size: var(--w3c-text-01);
-	color: var(--w3c-secondary-color);
+	color: var(--w3c-field-hint-color);
 	margin-block: 0.25rem;
 	max-inline-size: rem($text-measure);
 }
@@ -121,7 +121,7 @@ label,
 }
 
 .required {
-	color: var(--w3c-secondary-color);
+	color: var(--w3c-required-color);
 	font-weight: normal;
 }
 
@@ -134,7 +134,7 @@ label,
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px var(--w3c-focus-ring-color);
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 0;
 	}
 }
@@ -150,7 +150,7 @@ label,
 		border-color: currentColor;
 		box-shadow: inset 0 0 0 4px;
 		margin-inline: rem(-5);
-		outline: 3px solid var(--w3c-focus-ring-color);
+		outline: 3px solid var(--w3c-focus-outline-color);
 		padding-inline: rem(5);
 	}
 }
@@ -169,7 +169,7 @@ select {
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px var(--w3c-focus-ring-color);
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 0;
 	}
 }
@@ -319,7 +319,7 @@ Radio/checkbox inputs
 .radio-item:hover input:not(:disabled) + label,
 .checkbox-item:hover input:not(:disabled) + label {
 	&::before {
-		box-shadow: 0 0 0 4px var(--w3c-form-focus-shadow-color);
+		box-shadow: 0 0 0 4px var(--w3c-focus-shadow-color);
 	}
 }
 
@@ -328,7 +328,7 @@ Radio/checkbox inputs
 .checkbox-item input:focus + label {
 	&::before {
 		border-width: 4px;
-		box-shadow: 0 0 0 4px var(--w3c-focus-ring-color);
+		box-shadow: 0 0 0 4px var(--w3c-focus-outline-color);
 	}
 }
 
@@ -336,7 +336,7 @@ Radio/checkbox inputs
 .radio-item:hover input:focus + label,
 .checkbox-item:hover input:focus + label {
 	&::before {
-		box-shadow: 0 0 0 4px var(--w3c-focus-ring-color);
+		box-shadow: 0 0 0 4px var(--w3c-focus-outline-color);
 	}
 }
 
@@ -443,9 +443,9 @@ show all available options outright, rather than hide them behind a <select>
 
 	// Input with focus
 	input:focus + label {
-		border-color: var(--w3c-focus-ring-color);
+		border-color: var(--w3c-focus-outline-color);
 		box-shadow: inset 0 0 0 4px;
-		outline: solid 2px var(--w3c-focus-ring-color);
+		outline: solid 2px var(--w3c-focus-outline-color);
 	}
 
 	// Input checked
@@ -652,7 +652,7 @@ Progress bar
 }
 
 .progress-list a {
-	color: var(--w3c-secondary-color);
+	color: var(--w3c-progress-color);
 
 	&:visited {
 		color: var(--w3c-link-visited-color);
@@ -665,7 +665,7 @@ Progress bar
 	&:focus {
 		box-shadow: 0 0 0 2px;
 		color: var(--w3c-emphasis-color);
-		outline: solid 3px var(--w3c-focus-ring-color);
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 2px;
 		text-decoration: none;
 	}
