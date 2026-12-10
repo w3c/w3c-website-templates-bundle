@@ -25,32 +25,32 @@
 
 .u-bg-error.u-bg-error {
 
-	background-color: var(--w3c-error-bg);
+	background-color: var(--w3c-error-color);
 	border-color: var(--w3c-error-color);
-	color: var(--w3c-inverse-color);
+	color: var(--w3c-error-contrast-color);
 
 }
 
 .u-bg-info.u-bg-info {
 
-	background-color: var(--w3c-info-bg);
+	background-color: var(--w3c-info-color);
 	border-color: var(--w3c-info-color);
-	color: var(--w3c-inverse-color);
+	color: var(--w3c-info-contrast-color);
 
 }
 
 .u-bg-success.u-bg-success {
 
-	background-color: var(--w3c-success-bg);
+	background-color: var(--w3c-success-color);
 	border-color: var(--w3c-success-color);
-	color: var(--w3c-inverse-color);
+	color: var(--w3c-success-contrast-color);
 
 }
 
 .u-bg-warning.u-bg-warning {
-	background-color: var(--w3c-warning-bg);
+	background-color: var(--w3c-warning-color);
 	border-color: var(--w3c-warning-color);
-	color: var(--w3c-body-color);
+	color: var(--w3c-warning-contrast-color);
 }
 
 
@@ -94,6 +94,6 @@
 
 	background-color: var(--w3c-body-bg);
 	border-color: var(--w3c-warning-color);
-	color: var(--w3c-body-color);
+	color: var(--w3c-warning-contrast-color);
 
 }

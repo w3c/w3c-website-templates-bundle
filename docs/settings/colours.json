@@ -123,11 +123,6 @@
 				"alt-variable": "--w3c-dark-green"
 			},
 			{
-				"color": "#046704",
-				"variable": "--w3c-success-bg",
-				"alt-variable": "--w3c-dark-green"
-			},
-			{
 				"color": "#ffffff",
 				"variable": "--w3c-success-contrast-color",
 				"alt-variable": "--w3c-white"
@@ -135,11 +130,6 @@
 			{
 				"color": "#002a56",
 				"variable": "--w3c-info-color",
-				"alt-variable": "--w3c-deep-blue"
-			},
-			{
-				"color": "#002a56",
-				"variable": "--w3c-info-bg",
 				"alt-variable": "--w3c-deep-blue"
 			},
 			{
@@ -153,11 +143,6 @@
 				"alt-variable": "--w3c-amber"
 			},
 			{
-				"color": "#c28605",
-				"variable": "--w3c-warning-bg",
-				"alt-variable": "--w3c-amber"
-			},
-			{
 				"color": "#111111",
 				"variable": "--w3c-warning-contrast-color",
 				"alt-variable": "--w3c-off-black"
@@ -165,11 +150,6 @@
 			{
 				"color": "#a82615",
 				"variable": "--w3c-error-color",
-				"alt-variable": "--w3c-dark-red"
-			},
-			{
-				"color": "#a82615",
-				"variable": "--w3c-error-bg",
 				"alt-variable": "--w3c-dark-red"
 			},
 			{
