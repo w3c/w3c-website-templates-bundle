@@ -3,7 +3,8 @@
 \*------------------------------------*/
 
 .translations {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 	font-size: var(--w3c-text-01);
 	padding: rem(10) rem(20);
 }

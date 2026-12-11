@@ -37,7 +37,8 @@
 }
 
 .post .related__inner {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 	padding: rem(28) rem(20);
 
 	> *:first-child {
@@ -53,16 +54,16 @@
 	}
 
 	a {
-		color: $storm-gray;
+		color: var(--w3c-secondary-color);
 
 		&:focus {
-			color: $black;
+			color: var(--w3c-emphasis-color);
 		}
 	}
 }
 
 .post .related__inner ul:not(:last-of-type) {
-	border-block-end: solid 1px $border-color;
+	border-block-end: solid 1px var(--w3c-border-color);
 	padding-block-end: rem(24);
 
 	+ h3 {
@@ -118,19 +119,19 @@
 
 	.skip-to-comments,
 	.skip-to-comment-form {
-		color: $storm-gray;
+		color: var(--w3c-secondary-color);
 		display: inline-block;
 		padding-block: rem(11);
 		text-decoration: underline;
 
 		&:visited {
-			color: $storm-gray;
+			color: var(--w3c-secondary-color);
 		}
 
 		&:focus {
-			background-color: $focus-color;
-			background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-			color: $black;
+			background-color: var(--w3c-focus-bg);
+			background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+			color: var(--w3c-focus-color);
 			text-decoration: none;
 		}
 	}
@@ -144,7 +145,7 @@
 	}
 
 	.rss {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px var(--w3c-border-color);
 		padding-block-start: rem(40);
 	}
 }
@@ -158,7 +159,7 @@
 }
 
 .post__notes {
-	border-block-start: solid 1px $border-color;
+	border-block-start: solid 1px var(--w3c-border-color);
 	margin-block-start: rem(60);
 	padding-block-start: rem(20);
 

@@ -4,9 +4,9 @@
 
 .skip-link {
 	@extend .visuallyhidden;
-	background-color: $focus-color;
-	border: solid 3px $black;
-	color: $black;
+	background-color: var(--w3c-focus-bg);
+	border: solid 3px var(--w3c-focus-border-color);
+	color: var(--w3c-focus-color);
 	padding: em(10) em(15);
     position: absolute;
 	text-decoration: none;

@@ -10,11 +10,13 @@
 }
 
 .global-header {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
+	color: var(--w3c-body-color);
 }
 
 .global-header .banner {
-	background-color: $light-blue;
+	background-color: var(--w3c-banner-bg);
+	color: var(--w3c-banner-color);
 }
 
 .global-header .banner__inner {
@@ -27,16 +29,17 @@
 	}
 
 	a {
-		color: $deep-blue;
+		color: var(--w3c-banner-link-color);
 
 		&:focus {
-			color: $black;
+			color: var(--w3c-emphasis-color);
 		}
 	}
 }
 
 #lang-nav {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 
 	.l-cluster > * {
 		justify-content: flex-end;
@@ -48,7 +51,7 @@
 	}
 
 	a {
-		color: $off-black;
+		color: var(--w3c-body-color);
 		display: block;
 		font-size: var(--w3c-text-01);
 		padding-block: rem(12);

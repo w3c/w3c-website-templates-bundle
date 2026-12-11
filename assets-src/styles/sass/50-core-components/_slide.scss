@@ -36,7 +36,7 @@
 	position: relative;
 
 	&::before {
-		background-color: $purple;
+		background-color: var(--w3c-quote-color);
         block-size: 100%;
 		border-radius: rem(5);
 		content: '';
@@ -79,8 +79,9 @@
 
 
 .slide__logo {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
 	block-size: rem(120);
+	color: var(--w3c-body-color);
     inline-size: rem(180);
 	padding: rem(24);
 	position: relative;

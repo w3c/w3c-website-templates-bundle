@@ -10,10 +10,10 @@
 button,
 .button {
     align-items: center;
-	background-color: $link-color;
-	border: solid 2px $link-color;
+	background-color: var(--w3c-button-bg);
+	border: solid 2px var(--w3c-button-border-color);
 	border-radius: rem(24);
-	color: $white;
+	color: var(--w3c-button-color);
 	display: inline-flex;
 	font-size: var(--w3c-text-01);
 	font-weight: $emphasis;
@@ -23,15 +23,16 @@ button,
 	padding: rem(11) rem(24);
 
 	&:hover {
-		background-color: $link-color--hover;
-		border-color: $link-color--hover;
+		background-color: var(--w3c-button-hover-bg);
+		border-color: var(--w3c-button-hover-border-color);
+		color: var(--w3c-button-hover-color);
 	}
 
 	&:focus,
 	&:active {
-		color: $black;
-		background-color: $focus-color;
-		border-color: $black;
+		color: var(--w3c-focus-color);
+		background-color: var(--w3c-focus-bg);
+		border-color: var(--w3c-focus-border-color);
 	}
 }
 
@@ -57,18 +58,18 @@ Remove link styling from links styled as buttons.
 // For buttons with a visible border
 .button--alt {
 	background-color: transparent;
-	color: $link-color;
+	color: var(--w3c-button-alt-color);
 
 	&:hover {
-		background-color: $light-blue;
-		color: $link-color--hover;
+		background-color: var(--w3c-button-alt-hover-bg);
+		color: var(--w3c-button-alt-hover-color);
 	}
 
 	&:focus,
 	&:active {
-		background-color: $focus-color;
+		background-color: var(--w3c-focus-bg);
 		border-width: 3px;
-		color: $black;
+		color: var(--w3c-focus-color);
 		padding: rem(10) rem(23);
 	}
 }
@@ -79,13 +80,14 @@ Remove link styling from links styled as buttons.
 	background-color: transparent;
 	border-color: transparent;
 	border-radius: 0;
-	color: $black;
+	color: var(--w3c-emphasis-color);
 	font-weight: normal;
 	padding-inline: 0;
 
 	&:hover {
 		background-color: transparent;
 		border-color: transparent;
+		color: var(--w3c-emphasis-color);
 	}
 }
 
@@ -94,17 +96,17 @@ Remove link styling from links styled as buttons.
 .button[disabled],
 .button[disabled],
 .button.js-disabled {
-	background-color: $twiki-gray;
-	border-color: $twiki-gray;
+	background-color: var(--w3c-button-disabled-bg);
+	border-color: var(--w3c-button-disabled-bg);
 	box-shadow: none;
-	color: #303030;
+	color: var(--w3c-button-disabled-color);
 	cursor: not-allowed;
 
 	&:hover,
 	&:focus,
 	&:active {
-		background-color: $twiki-gray;
-		color: #303030;
+		background-color: var(--w3c-button-disabled-bg);
+		color: var(--w3c-button-disabled-color);
 		outline: 0;
 	}
 }

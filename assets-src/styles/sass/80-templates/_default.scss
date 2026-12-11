@@ -32,18 +32,18 @@
 }
 
 .default .related {
-	border-block-start: solid 10px $w3c-blue;
+	border-block-start: solid 10px var(--w3c-primary-color);
 	padding-block-start: rem(20);
 }
 
 .related [aria-current] {
-	color: $off-black;
+	color: var(--w3c-body-color);
 	text-decoration: none;
 }
 
 .default .related__inner {
 	@include mq($bp-tab-large) {
-		border-inline-start: solid 1px $border-color;
+		border-inline-start: solid 1px var(--w3c-border-color);
 		padding-inline: rem(20);
 	}
 }

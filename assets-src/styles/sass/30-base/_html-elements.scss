@@ -29,7 +29,7 @@ small,
 
 
 .small-caps {
-	text-shadow: 0 0 0 $off-black;
+	text-shadow: 0 0 0 var(--w3c-body-color);
 	text-transform: uppercase;
 }
 

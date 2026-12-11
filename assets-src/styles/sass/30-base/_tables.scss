@@ -3,14 +3,14 @@
 \*------------------------------------*/
 
 table {
-    border: 1px solid $border-color;
+    border: 1px solid var(--w3c-border-color);
     border-collapse: collapse;
     margin-block: 1rem;
     width: 100%;
 }
 
 .col-border tr :where(td, th) {
-    border-inline-end: 1px solid $border-color;
+    border-inline-end: 1px solid var(--w3c-border-color);
 
     &:last-child {
         border-inline-end: none;
@@ -18,7 +18,8 @@ table {
 }
 
 tr:nth-child(even) {
-    background-color: rgba(#cecdcd, 0.5);
+    background-color: var(--w3c-table-stripe-bg);
+    color: var(--w3c-body-color);
 }
 
 th,
@@ -44,8 +45,8 @@ td, th {
 
 thead th,
 tfoot th {
-    background-color: $deep-blue;
-    color: $white;
+    background-color: var(--w3c-inverse-bg);
+    color: var(--w3c-inverse-color);
     vertical-align: bottom;
 }
 
@@ -56,7 +57,7 @@ https://adrianroselli.com/2020/11/under-engineered-responsive-tables.html
  */
 @media screen {
     .table-wrap {
-        border: 1px solid $border-color;
+        border: 1px solid var(--w3c-border-color);
         margin-block: 1rem;
         max-inline-size: 100% !important;
 
@@ -70,9 +71,9 @@ https://adrianroselli.com/2020/11/under-engineered-responsive-tables.html
         }
 
         &:focus {
-            border-color: $black;
+            border-color: var(--w3c-emphasis-color);
             box-shadow: inset 0 0 0 4px;
-            outline: 3px solid $focus-color;
+            outline: 3px solid var(--w3c-focus-outline-color);
         }
     }
 }
