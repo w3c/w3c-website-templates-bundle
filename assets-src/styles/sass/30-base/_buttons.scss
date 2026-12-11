@@ -87,6 +87,7 @@ Remove link styling from links styled as buttons.
 	&:hover {
 		background-color: transparent;
 		border-color: transparent;
+		color: var(--w3c-emphasis-color);
 	}
 }
 
