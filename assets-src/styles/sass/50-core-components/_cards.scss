@@ -3,9 +3,10 @@
 \*------------------------------------*/
 
 .card:not(.card--user, .card--post, .card--event) {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
     block-size: 100%;
 	border-radius: rem(4);
+	color: var(--w3c-body-color);
 	display: flex;
 	flex-direction: column;
 	overflow: hidden;
@@ -33,7 +34,7 @@
 
 .card__link {
 	border: 0;
-	color: $off-black;
+	color: var(--w3c-body-color);
 	text-decoration: none;
 
 	&:hover {
@@ -41,9 +42,9 @@
 	}
 
 	&:focus {
-		background-color: $focus-color;
-		background-image: linear-gradient(to top, $black 3px, $focus-color 3px, $focus-color);
-		color: $black;
+		background-color: var(--w3c-focus-bg);
+		background-image: linear-gradient(to top, var(--w3c-focus-border-color) 3px, var(--w3c-focus-bg) 3px, var(--w3c-focus-bg));
+		color: var(--w3c-focus-color);
 		text-decoration: none;
 	}
 }
@@ -52,7 +53,7 @@
 
 /* Card variants */
 :where(.card--event, .card--member, .card--group) {
-	box-shadow: -1px 1px 4px 0 rgba(55,70,95,0.12);
+	box-shadow: -1px 1px 4px 0 var(--w3c-shadow-color);
 }
 
 
@@ -62,19 +63,19 @@
 	padding: 1rem;
 
 	&.conference {
-		border-color: $teal-green;
+		border-color: var(--w3c-event-conference-color);
 	}
 
 	&.meeting {
-		border-color: $aqua;
+		border-color: var(--w3c-event-meeting-color);
 	}
 
 	&.talk {
-		border-color: $deep-blue;
+		border-color: var(--w3c-event-talk-color);
 	}
 
 	&.workshop {
-		border-color: $red;
+		border-color: var(--w3c-event-workshop-color);
 	}
 
 	+ .card--event {
@@ -130,7 +131,7 @@
 	}
 
 	.date-location > div:last-child {
-		border-inline-start: solid 1px $border-color;
+		border-inline-start: solid 1px var(--w3c-border-color);
 		padding-inline-start: rem(12);
 	}
 }
@@ -145,7 +146,7 @@
 	margin-block-end: rem(30);
 
 	+ .card--post {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px var(--w3c-border-color);
 	}
 
 	.sidebar {
@@ -169,7 +170,7 @@
 		margin-block-start: rem(40);
 
 		a {
-			color: $black;
+			color: var(--w3c-emphasis-color);
 
 			.icon {
 				block-size: 0.8em;
@@ -224,7 +225,7 @@
 	padding-block: rem(40) rem(30);
 
 	+ .card--user {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px var(--w3c-border-color);
 	}
 
 	.sidebar {

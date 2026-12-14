@@ -3,7 +3,7 @@
 \*------------------------------------*/
 
 .component--quote {
-	color: $purple;
+	color: var(--w3c-quote-color);
 	font-size: var(--w3c-text-1);
 	font-weight: bold;
 	margin-inline-end: 0;
@@ -12,7 +12,7 @@
 	position: relative;
 
 	&::before {
-		background-color: $purple;
+		background-color: var(--w3c-quote-color);
 		border-radius: rem(5);
         inline-size: rem(10);
 		inset-inline-start: rem(-10);

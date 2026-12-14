@@ -3,7 +3,8 @@
 \*------------------------------------*/
 
 .hero {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 
 	.l-sidebar > *,
 	.l-sidebar > * > * {
@@ -51,7 +52,8 @@
 }
 
 .hero--listing {
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
+	color: var(--w3c-body-color);
 	margin-block-end: rem(20);
 	padding-block-end: rem(40);
 
@@ -89,13 +91,13 @@
 		white-space: nowrap;
 
 		&:hover {
-			box-shadow: 0 0 4px 2px rgba(84,84,84,0.25);
+			box-shadow: 0 0 4px 2px var(--w3c-shadow-color-lg);
 		}
 
 		&:focus {
 			border-color: inherit;
 			box-shadow: inset 0 0 0 2px;
-			outline: solid 3px $focus-color;
+			outline: solid 3px var(--w3c-focus-outline-color);
 			outline-offset: 0;
 		}
 	}

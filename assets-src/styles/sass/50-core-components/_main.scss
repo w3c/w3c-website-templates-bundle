@@ -16,6 +16,15 @@ main,
 	padding-block: rem(8) rem(48);
     padding-inline: 5vw;
 
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		color: var(--w3c-heading-color);
+	}
+
 	/* Remove bottom margin from last child of content area */
 	> *:last-child {
 		margin-block-end: 0;

@@ -11,14 +11,16 @@
 
 .listing:not(.technical-reports) {
 	#breadcrumb {
-		background-color: $white;
+		background-color: var(--w3c-body-bg);
+		color: var(--w3c-body-color);
 	}
 
 	main,
 	#main {
-		background-color: $mist-gray;
-		box-shadow: 0 0 0 100vmax $mist-gray;
+		background-color: var(--w3c-secondary-bg);
+		box-shadow: 0 0 0 100vmax var(--w3c-secondary-bg);
 		clip-path: inset(0 -100vmax);
+		color: var(--w3c-body-color);
 	}
 
 	:nth-child(1 of .card--event) {

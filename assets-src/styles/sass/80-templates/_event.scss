@@ -24,19 +24,19 @@
 	}
 
 	&.conference::before {
-		background-color: $teal-green;
+		background-color: var(--w3c-event-conference-color);
 	}
 
 	&.meeting::before {
-		background-color: $aqua;
+		background-color: var(--w3c-event-meeting-color);
 	}
 
 	&.talk::before {
-		background-color: $deep-blue;
+		background-color: var(--w3c-event-talk-color);
 	}
 
 	&.workshop::before {
-		background-color: $red;
+		background-color: var(--w3c-event-workshop-color);
 	}
 
 	 h1 {

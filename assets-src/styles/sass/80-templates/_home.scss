@@ -4,7 +4,8 @@
 
 .home {
 	.hero {
-		background-color: $white;
+		background-color: var(--w3c-body-bg);
+		color: var(--w3c-body-color);
 	}
 
 	.component--members {

@@ -4,7 +4,8 @@
 
 @media screen {
 	#archive-banner {
-		background-color: #f9dc4a;
+		background-color: var(--w3c-archive-banner-bg);
+		color: var(--w3c-body-color);
 		padding-block: 1.25rem;
 	}
 
@@ -55,17 +56,17 @@
 	}
 
 	#archive-banner a {
-		color: #024488;
+		color: var(--w3c-archive-banner-link-color);
 	}
 
 	#archive-banner a:visited {
-		color: #024488;
+		color: var(--w3c-archive-banner-link-color);
 	}
 
 	#archive-banner a:focus {
 		background-image: none;
-		color: #000;
-		outline: solid 2px #000;
+		color: var(--w3c-archive-banner-color);
+		outline: solid 2px var(--w3c-archive-banner-color);
 		outline-offset: 1px;
 		text-decoration: none;
 	}
@@ -103,7 +104,7 @@
 	#archive-banner a:link,
 	#archive-banner a:visited,
 	#archive-banner a {
-		color: #000;
+		color: var(--w3c-archive-banner-color);
 	}
 
 	#archive-banner a[href]::after {

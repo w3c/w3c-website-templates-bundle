@@ -110,7 +110,7 @@ label,
 
 .field-hint {
 	font-size: var(--w3c-text-01);
-	color: $storm-gray;
+	color: var(--w3c-field-hint-color);
 	margin-block: 0.25rem;
 	max-inline-size: rem($text-measure);
 }
@@ -121,7 +121,7 @@ label,
 }
 
 .required {
-	color: $storm-gray;
+	color: var(--w3c-required-color);
 	font-weight: normal;
 }
 
@@ -134,7 +134,7 @@ label,
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px $focus-color;
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 0;
 	}
 }
@@ -150,7 +150,7 @@ label,
 		border-color: currentColor;
 		box-shadow: inset 0 0 0 4px;
 		margin-inline: rem(-5);
-		outline: 3px solid $focus-color;
+		outline: 3px solid var(--w3c-focus-outline-color);
 		padding-inline: rem(5);
 	}
 }
@@ -169,7 +169,7 @@ select {
 
 	&:focus {
 		box-shadow: inset 0 0 0 2px;
-		outline: solid 3px $focus-color;
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 0;
 	}
 }
@@ -319,7 +319,7 @@ Radio/checkbox inputs
 .radio-item:hover input:not(:disabled) + label,
 .checkbox-item:hover input:not(:disabled) + label {
 	&::before {
-		box-shadow: 0 0 0 4px $blue;
+		box-shadow: 0 0 0 4px var(--w3c-focus-shadow-color);
 	}
 }
 
@@ -328,7 +328,7 @@ Radio/checkbox inputs
 .checkbox-item input:focus + label {
 	&::before {
 		border-width: 4px;
-		box-shadow: 0 0 0 4px $focus-color;
+		box-shadow: 0 0 0 4px var(--w3c-focus-outline-color);
 	}
 }
 
@@ -336,7 +336,7 @@ Radio/checkbox inputs
 .radio-item:hover input:focus + label,
 .checkbox-item:hover input:focus + label {
 	&::before {
-		box-shadow: 0 0 0 4px $focus-color;
+		box-shadow: 0 0 0 4px var(--w3c-focus-outline-color);
 	}
 }
 
@@ -437,14 +437,15 @@ show all available options outright, rather than hide them behind a <select>
 
 	// Input with hover
 	> * > *:hover label {
-		background-color: $light-blue;
+		background-color: var(--w3c-primary-subtle-bg);
+		color: var(--w3c-body-color);
 	}
 
 	// Input with focus
 	input:focus + label {
-		border-color: $focus-color;
+		border-color: var(--w3c-focus-outline-color);
 		box-shadow: inset 0 0 0 4px;
-		outline: solid 2px $focus-color;
+		outline: solid 2px var(--w3c-focus-outline-color);
 	}
 
 	// Input checked
@@ -490,28 +491,28 @@ Fixed input widths
 Error styles
  */
 [data-component="error-summary"] li a {
-	color: $error-color;
+	color: var(--w3c-error-color);
 	display: inline-block;
 	font-weight: bold;
 	padding-block: rem(10);
 
 	&:hover,
 	&:visited {
-		color: $error-color;
+		color: var(--w3c-error-color);
 	}
 
 	&:focus {
-		color: $black;
+		color: var(--w3c-emphasis-color);
 	}
 }
 
 .field--error {
-	border-inline-start: solid rem(5) $error-color;
+	border-inline-start: solid rem(5) var(--w3c-error-color);
 	padding-inline-start: rem(15);
 
 	input:not([type="file"]),
 	textarea:not(:focus) {
-		border-color: $error-color;
+		border-color: var(--w3c-error-color);
 	}
 
 	input:focus,
@@ -521,7 +522,7 @@ Error styles
 }
 
 .field-error-msg {
-	color: $error-color;
+	color: var(--w3c-error-color);
 	font-weight: bold;
 	margin-block-start: rem(15);
 }
@@ -542,7 +543,7 @@ Progress bar
 	position: relative;
 
 	&::after {
-		background-color: $storm-gray;
+		background-color: var(--w3c-progress-color);
 		block-size: rem(13);
 		content:'';
 		inline-size: rem(3);
@@ -571,7 +572,7 @@ Progress bar
 
 .progress-list li.complete {
 	&::after {
-		background-color: $teal-green;
+		background-color: var(--w3c-progress-complete-color);
 	}
 }
 
@@ -603,28 +604,29 @@ Progress bar
 
 .progress-step__marker {
 	align-items: center;
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
 	block-size: rem(44);
-	border: solid 3px $storm-gray;
+	border: solid 3px var(--w3c-progress-color);
 	border-radius: 50%;
+	color: var(--w3c-body-color);
 	display: flex;
 	inline-size: rem(44);
 	justify-content: center;
 
 	@include mq($bp-tab-small) {
-		box-shadow: 0 0 0 rem(10) $white;
+		box-shadow: 0 0 0 rem(10) var(--w3c-body-bg);
 	}
 }
 
 .progress-step__marker.complete {
-	background-color: $teal-green;
-	border-color: $teal-green;
-	color: $white;
+	background-color: var(--w3c-progress-complete-color);
+	border-color: var(--w3c-progress-complete-color);
+	color: var(--w3c-inverse-color);
 	position: relative;
 
 	&::before,
 	&::after {
-		background-color: $teal-green;
+		background-color: var(--w3c-progress-complete-color);
 		content: '';
 		position: absolute;
 	}
@@ -650,25 +652,25 @@ Progress bar
 }
 
 .progress-list a {
-	color: $storm-gray;
+	color: var(--w3c-progress-color);
 
 	&:visited {
-		color: $link-color--visited;
+		color: var(--w3c-link-visited-color);
 	}
 
 	&:hover {
-		color: $link-color--hover;
+		color: var(--w3c-link-hover-color);
 	}
 
 	&:focus {
 		box-shadow: 0 0 0 2px;
-		color: $black;
-		outline: solid 3px $focus-color;
+		color: var(--w3c-emphasis-color);
+		outline: solid 3px var(--w3c-focus-outline-color);
 		outline-offset: 2px;
 		text-decoration: none;
 	}
 
 	&:active {
-		color: $black;
+		color: var(--w3c-emphasis-color);
 	}
 }

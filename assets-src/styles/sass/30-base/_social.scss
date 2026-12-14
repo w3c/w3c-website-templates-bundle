@@ -13,6 +13,6 @@
 	}
 
 	&:hover .icon {
-		color: $link-color--hover;
+		color: var(--w3c-link-hover-color);
 	}
 }

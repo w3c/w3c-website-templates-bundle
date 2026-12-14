@@ -3,7 +3,8 @@
 \*------------------------------------*/
 
 .component--members {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 	padding-block: rem(25);
 }
 
@@ -29,7 +30,8 @@
 
 .component--members__grid figure {
 	align-items: center;
-	background-color: $white;
+	background-color: var(--w3c-body-bg);
+	color: var(--w3c-body-color);
 	display: flex;
 	justify-content: center;
 	margin-block-end: rem(20);

@@ -1,0 +1,176 @@
+/*------------------------------------*\
+    #Color custom properties
+
+    Colors are exposed as CSS custom properties in two layers, the same way
+    Bootstrap does it.
+
+    1. Palette: every color, with a generic name (--w3c-white, --w3c-blue).
+    2. Elements: variables named after what they style (--w3c-body-bg,
+       --w3c-link-color, --w3c-button-bg). They reference the palette and are
+       the only ones used by the CSS rules.
+
+    To change colors, load a stylesheet after core.css and advanced.css that
+    overrides these variables on :root. Override the element layer to change
+    one thing, or the palette to change a color everywhere it is used.
+
+    Imported by core.css only: advanced.css relies on core.css being loaded.
+\*------------------------------------*/
+
+:root {
+    /* 1. Palette */
+    --w3c-black: #000;
+    --w3c-off-black: #111;
+    --w3c-white: #fff;
+    --w3c-mist-gray: #f8f8fb;
+    --w3c-light-gray: #f5f5f5;
+    --w3c-cloud-gray: #f3f3f6;
+    --w3c-twiki-gray: #cac9c9;
+    --w3c-storm-gray: #545454;
+    --w3c-charcoal: #333;
+    --w3c-dark-gray: #303030;
+    --w3c-red: #e93737;
+    --w3c-light-red: #ec7070;
+    --w3c-dark-red: #a82615;
+    --w3c-coral: #fc7750;
+    --w3c-light-coral: #fea78d;
+    --w3c-yellow: #f9dc4a;
+    --w3c-amber: #c28605;
+    --w3c-dark-green: #046704;
+    --w3c-deep-green: #0a4343;
+    --w3c-teal-green: #237978;
+    --w3c-aqua: #1bc0d7;
+    --w3c-bright-blue: #0073d8;
+    --w3c-sky-blue: #649bc5;
+    --w3c-light-blue: #cbe0fb;
+    --w3c-blue: #005a9c;
+    --w3c-royal-blue: #024488;
+    --w3c-deep-blue: #002a56;
+    --w3c-purple: #75336c;
+    --w3c-violet: #6200ee;
+    --w3c-light-violet: #baa1dd;
+    --w3c-pink: #ddb0c8;
+    --w3c-light-pink: #eeccdc;
+
+    /* Channels (red, green, blue) for colors with transparency, used as
+       rgba(var(--w3c-slate-rgb), .5) */
+    --w3c-black-rgb: 0, 0, 0;
+    --w3c-slate-rgb: 55, 70, 95;
+    --w3c-storm-gray-rgb: 84, 84, 84;
+    --w3c-ash-gray-rgb: 206, 205, 205;
+
+
+    /* 2. Elements */
+
+    /* Body and text */
+    --w3c-body-color: var(--w3c-off-black);
+    --w3c-body-bg: var(--w3c-white);
+    --w3c-emphasis-color: var(--w3c-black);
+    --w3c-secondary-color: var(--w3c-storm-gray);
+    --w3c-secondary-bg: var(--w3c-mist-gray);
+    --w3c-border-color: var(--w3c-twiki-gray);
+    --w3c-placeholder-color: var(--w3c-twiki-gray);
+
+    /* Links */
+    --w3c-link-color: var(--w3c-blue);
+    --w3c-link-visited-color: var(--w3c-purple);
+    --w3c-link-hover-color: var(--w3c-deep-blue);
+
+    /* Focus */
+    --w3c-focus-bg: var(--w3c-yellow);
+    --w3c-focus-color: var(--w3c-black);
+    --w3c-focus-border-color: var(--w3c-black);
+    --w3c-focus-outline-color: var(--w3c-yellow);
+
+    /* Fills: primary, subtle and inverse */
+    --w3c-primary-color: var(--w3c-blue);
+    --w3c-primary-bg: var(--w3c-blue);
+    --w3c-primary-subtle-bg: var(--w3c-light-blue);
+    --w3c-inverse-bg: var(--w3c-deep-blue);
+    --w3c-inverse-color: var(--w3c-white);
+
+    /* Status */
+    --w3c-success-color: var(--w3c-dark-green);
+    --w3c-success-contrast-color: var(--w3c-white);
+    --w3c-info-color: var(--w3c-deep-blue);
+    --w3c-info-contrast-color: var(--w3c-white);
+    --w3c-warning-color: var(--w3c-amber);
+    --w3c-warning-contrast-color: var(--w3c-off-black);
+    --w3c-error-color: var(--w3c-dark-red);
+    --w3c-error-contrast-color: var(--w3c-white);
+    --w3c-active-bg: var(--w3c-coral);
+    --w3c-active-color: var(--w3c-off-black);
+    --w3c-category-bg: var(--w3c-purple);
+    --w3c-category-color: var(--w3c-white);
+
+    /* Shadows */
+    --w3c-shadow-color-sm: rgba(var(--w3c-slate-rgb), 0.07);
+    --w3c-shadow-color: rgba(var(--w3c-slate-rgb), 0.12);
+    --w3c-shadow-color-lg: rgba(var(--w3c-storm-gray-rgb), 0.25);
+
+    /* Buttons */
+    --w3c-button-bg: var(--w3c-link-color);
+    --w3c-button-color: var(--w3c-white);
+    --w3c-button-border-color: var(--w3c-link-color);
+    --w3c-button-hover-bg: var(--w3c-link-hover-color);
+    --w3c-button-hover-color: var(--w3c-white);
+    --w3c-button-hover-border-color: var(--w3c-link-hover-color);
+    --w3c-button-alt-color: var(--w3c-link-color);
+    --w3c-button-alt-hover-bg: var(--w3c-primary-subtle-bg);
+    --w3c-button-alt-hover-color: var(--w3c-link-hover-color);
+    --w3c-button-disabled-bg: var(--w3c-twiki-gray);
+    --w3c-button-disabled-color: var(--w3c-dark-gray);
+
+    /* Header and banners */
+    --w3c-header-bg: var(--w3c-body-bg);
+    --w3c-header-color: var(--w3c-body-color);
+    --w3c-heading-color: var(--w3c-black);
+    --w3c-global-nav-bg: var(--w3c-body-bg);
+    --w3c-global-nav-color: var(--w3c-body-color);
+    --w3c-global-nav-border-color: var(--w3c-global-nav-bg);
+    --w3c-banner-bg: var(--w3c-light-blue);
+    --w3c-banner-color: var(--w3c-body-color);
+    --w3c-banner-link-color: var(--w3c-deep-blue);
+    --w3c-archive-banner-bg: var(--w3c-yellow);
+    --w3c-archive-banner-color: var(--w3c-black);
+    --w3c-archive-banner-link-color: var(--w3c-royal-blue);
+    --w3c-badge-bg: var(--w3c-red);
+    --w3c-acl-private-bg: var(--w3c-teal-green);
+    --w3c-acl-private-color: var(--w3c-white);
+    --w3c-acl-member-bg: var(--w3c-pink);
+    --w3c-acl-member-color: var(--w3c-black);
+    --w3c-acl-team-bg: var(--w3c-light-red);
+    --w3c-acl-team-color: var(--w3c-black);
+
+    /* Content */
+    --w3c-quote-color: var(--w3c-purple);
+    --w3c-table-stripe-bg: rgba(var(--w3c-ash-gray-rgb), 0.5);
+    --w3c-tag-bg: rgba(var(--w3c-ash-gray-rgb), 0.5);
+    --w3c-tag-border-color: rgba(var(--w3c-ash-gray-rgb), 0.5);
+    --w3c-tag-color: var(--w3c-body-color);
+    --w3c-maturity-level-bg: rgba(var(--w3c-ash-gray-rgb), 0.5);
+    --w3c-maturity-level-color: var(--w3c-body-color);
+    --w3c-evangelists-border-color: var(--w3c-sky-blue);
+    --w3c-collapsibles-color: var(--w3c-charcoal);
+    --w3c-technical-reports-hero-bg: var(--w3c-cloud-gray);
+    --w3c-event-conference-color: var(--w3c-teal-green);
+    --w3c-event-meeting-color: var(--w3c-aqua);
+    --w3c-event-talk-color: var(--w3c-deep-blue);
+    --w3c-event-workshop-color: var(--w3c-red);
+
+    /* Forms and widgets */
+    --w3c-field-hint-color: var(--w3c-secondary-color);
+    --w3c-required-color: var(--w3c-secondary-color);
+    --w3c-progress-color: var(--w3c-storm-gray);
+    --w3c-progress-complete-color: var(--w3c-teal-green);
+    --w3c-focus-shadow-color: var(--w3c-bright-blue);
+    --w3c-autocomplete-selected-bg: var(--w3c-bright-blue);
+    --w3c-autocomplete-selected-color: var(--w3c-white);
+    --w3c-autocomplete-menu-shadow-color: rgba(var(--w3c-black-rgb), 0.256863);
+    --w3c-multiselect-bg: var(--w3c-light-gray);
+    --w3c-multiselect-hover-bg: rgba(var(--w3c-black-rgb), 0.1);
+    --w3c-multiselect-border-color: rgba(var(--w3c-black-rgb), 0.42);
+    --w3c-multiselect-tag-bg: var(--w3c-royal-blue);
+    --w3c-multiselect-tag-color: var(--w3c-white);
+    --w3c-multiselect-focus-border-color: var(--w3c-light-violet);
+    --w3c-multiselect-focus-shadow-color: var(--w3c-violet);
+}

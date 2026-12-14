@@ -3,10 +3,11 @@
 \*------------------------------------*/
 
 .avatar {
-    background-color: $white;
+    background-color: var(--w3c-body-bg);
     block-size: rem(100);
-    border: solid 1px $w3c-blue;
+    border: solid 1px var(--w3c-primary-color);
     border-radius: 50%;
+    color: var(--w3c-body-color);
     inline-size: rem(100);
     overflow: hidden;
 

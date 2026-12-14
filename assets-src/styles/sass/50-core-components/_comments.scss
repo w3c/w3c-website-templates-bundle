@@ -3,7 +3,8 @@
 \*------------------------------------*/
 
 .comments {
-	background-color: $mist-gray;
+	background-color: var(--w3c-secondary-bg);
+	color: var(--w3c-body-color);
 	padding-block: rem(50);
 
 	h2 {
@@ -21,7 +22,7 @@
 	}
 
 	> li {
-		border-block-end: solid 1px $border-color;
+		border-block-end: solid 1px var(--w3c-border-color);
 		padding-block-end: rem(50);
 	}
 
@@ -58,7 +59,7 @@
 	position: relative;
 
 	&::before {
-		background-color: $w3c-blue;
+		background-color: var(--w3c-primary-bg);
         block-size: 100%;
 		border-radius: rem(3);
 		content: '';
@@ -69,7 +70,7 @@
 	}
 
 	> li {
-		border-block-start: solid 1px $border-color;
+		border-block-start: solid 1px var(--w3c-border-color);
 	}
 }
 
