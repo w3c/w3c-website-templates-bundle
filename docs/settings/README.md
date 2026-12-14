@@ -38,6 +38,8 @@ The palette is fixed: `--w3c-blue` is always blue, so never override a palette v
 }
 ```
 
+`theme-incubation.css` (source in `assets-src/styles/sass/95-themes/`) is an example of such an override: it contains only element variable declarations.
+
 SVG files loaded with `<img>` or `url()` cannot read these properties and keep their own fills.
 
 ### Color contrast
