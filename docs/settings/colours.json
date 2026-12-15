@@ -382,6 +382,16 @@
 				"alt-variable": "--w3c-body-color"
 			},
 			{
+				"color": "#005a9c",
+				"variable": "--w3c-tag-link-color",
+				"alt-variable": "--w3c-link-color"
+			},
+			{
+				"color": "#75336c",
+				"variable": "--w3c-tag-link-visited-color",
+				"alt-variable": "--w3c-link-visited-color"
+			},
+			{
 				"color": "rgba(206, 205, 205, 0.5)",
 				"variable": "--w3c-maturity-level-bg"
 			},
