@@ -27,7 +27,12 @@ Makes the tag links selectable if card link is stretched
 across entire card using pseudo element
  */
 a.tag {
+	color: var(--w3c-tag-link-color);
 	position: relative;
 	text-decoration: underline;
 	z-index: 10;
+
+	&:visited {
+		color: var(--w3c-tag-link-visited-color);
+	}
 }
